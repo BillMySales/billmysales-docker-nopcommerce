@@ -9,23 +9,25 @@ Maintained by [BillMySales](https://www.billmysales.com).
 | Component   | Image                                         | Default version      |
 |-------------|-----------------------------------------------|----------------------|
 | Web server  | `caddy:<ver>-alpine`                          | 2.11                 |
-| nopCommerce | own image (`image/`): the official application on `mcr.microsoft.com/dotnet/aspnet:<ver>-alpine` | 4.90.8 (.NET 9.0) |
+| nopCommerce | own image (`image/`): the official application on `mcr.microsoft.com/dotnet/aspnet:<ver>-alpine` | 5.00.2 (.NET 10.0) |
 | Database    | `postgres:<ver>-alpine`                       | 18                   |
-| Mailpit     | `axllent/mailpit` (optional, dev)             | v1.31                |
+| Mailpit     | `axllent/mailpit` (optional, dev)             | v1.35                |
 
 Why an own image: the official one (`nopcommerceteam/nopcommerce`) is only
 rebuilt for nopCommerce releases, so its .NET runtime falls behind
-Microsoft's monthly security patches (9.0.19 when 9.0.20 was out); it runs as
+Microsoft's monthly security patches; it runs as
 root and installs packages from Alpine's edge repositories with
 `--allow-untrusted`. `image/Dockerfile` copies the published application from
 the official image (nothing is compiled; builds in seconds) onto the current
 .NET runtime image, with the same native packages from Alpine's stable
 repositories, running as the image's unprivileged `app` user. It also drops
 two archives the official image ships by mistake (a developer's local
-`appsettings.json`/`plugins.json`). amd64 and arm64; tested on arm64.
+`appsettings.json`/`plugins.json`) and the native libraries for Windows and
+macOS (~450 MB). amd64 and arm64; tested on arm64.
 
-nopCommerce 4.90 runs on .NET 9, supported by Microsoft until November 2026;
-the next nopCommerce major moves to .NET 10.
+nopCommerce 5.00 is built for .NET 10, the long-term support release
+(supported by Microsoft until November 2028). .NET 11 exists; nopCommerce
+doesn't support it.
 
 PostgreSQL: nopCommerce supports SQL Server, MySQL/MariaDB and PostgreSQL;
 its own compose files use `postgres:latest`.
@@ -125,8 +127,8 @@ comes from `DB_*` on every start (`scripts/entrypoint.sh`), not from
     including tax or not, two tax categories (`NOP_TAX_RATE` for the first)
     replacing the installer's Books, Apparel..., a single free shipping
     method, only the "Check / money order" payment method (the installer
-    also enables PayPal, unconfigured, and "Manual", which stores card
-    numbers). With a Spanish culture: "Afecto"/"Exento", "Despacho", the
+    also enables PayPal, unconfigured), reminder emails to customers off
+    (see [Emails](#emails)). With a Spanish culture: "Afecto"/"Exento", "Despacho", the
     payment method renamed "Transferencia bancaria" with Spanish
     instructions, and Spanish email templates; other cultures get
     "Taxable"/"Exempt", "Shipping" and the installer's payment texts. For
@@ -134,7 +136,8 @@ comes from `DB_*` on every start (`scripts/entrypoint.sh`), not from
     `US-en-US`, `ES-es-ES` and `DE-de-DE`.
   - every run: the store URL (`NOP_URL`) and the SMTP account (`SMTP_*`;
     the sender name defaults to `NOP_STORE_NAME`, the address to
-    `noreply@example.com`).
+    `noreply@example.com`); texts and Spanish email templates that an upgrade
+    adds only in English (see [Upgrades](#upgrades)).
     The app container gets the same variables, so a change recreates it after
     `setup`.
 
@@ -182,7 +185,7 @@ per run, so nothing would ever be sent; `setup` sets 50.
 
 The language pack translates the store and the admin but not the email
 templates: with a Spanish culture (and `NOP_EMAILS_SPANISH=true`), `setup`
-writes Spanish subjects and bodies for the 46 active
+writes Spanish subjects and bodies for the 54 active
 templates (`config/nopcommerce/message-templates.es.json`) into the
 templates themselves, once (with a single published language nopCommerce
 ignores per-language template translations). Edit them in the admin
@@ -190,7 +193,15 @@ ignores per-language template translations). Edit them in the admin
 `Name` to its `subject` and `body`, generated from the database's English
 templates with a map of English to Spanish phrases: for a new nopCommerce
 version, compare it with the new database's `MessageTemplate` rows (names
-and `%tokens%`) and translate what changed.
+and `%tokens%`) and translate what changed. A template that is new in a
+version also has `replaces`, its English body: an upgraded store in Spanish
+gets the Spanish texts while the template still has that body.
+
+nopCommerce can remind customers of abandoned carts, unpaid orders and
+incomplete registrations (Promotions > Reminders). The installer turns the
+three on; `setup` turns them off once, as nopCommerce does on an upgrade: the
+one for unpaid orders tells the customer to order again, also when the store
+hasn't confirmed a bank transfer yet. Turn them on in the admin if wanted.
 
 The installer asks nopcommerce.com for the language pack's download link,
 sending the admin email (nopCommerce's web installer always does); use a
@@ -228,6 +239,12 @@ data `setup` fails and the restore would never run); the database must be
 running (`docker compose up -d db` if the stack is down). A restore replaces
 the database with a fresh copy, so nothing created after the backup remains.
 
+A backup that fails (database down, disk full) is deleted, the log says
+`Backup failed`, and the service becomes `unhealthy` when the last good one
+is older than the interval plus an hour. The store keeps running during a
+backup; the archive of the files is retried when one of them is deleted
+meanwhile.
+
 Upgrades
 --------
 
@@ -236,8 +253,23 @@ Back up first, then change `NOP_VERSION` in `.env` and run
 release and `setup` starts nopCommerce once to run its migrations. Read
 nopCommerce's release notes. Plugins that are new in a version are not
 installed on an upgrade (only on a new install): install them in the admin
-(Configuration > Local plugins) if needed. Rebuild regularly
-(`docker compose build --pull`) for .NET and Alpine security fixes.
+(Configuration > Local plugins) if needed.
+
+From 4.90 to 5.00:
+
+- News, forums and polls are plugins (`Misc.News`, `Misc.Forums`,
+  `Misc.Polls`): an upgraded store doesn't show them until they are
+  installed in the admin. Their data is kept.
+- The "Manual" payment method (credit cards typed in the store) doesn't
+  exist.
+- Third-party plugins need a version for 5.00.
+- nopCommerce adds the new texts only in English. `setup` copies them to the
+  store's language, so no internal names are shown; for the translations,
+  import the language pack of the version (Configuration > Languages; packs at
+  https://www.nopcommerce.com/translations/).
+
+Rebuild regularly (`docker compose build --pull && docker compose up -d`) for
+.NET and Alpine security fixes.
 
 Overrides
 ---------
@@ -347,10 +379,15 @@ What was checked for this stack:
 - Backup and restore (an order created after the backup is gone; uploads
   and DataProtection keys back: an admin session from before the backup
   still works).
-- Upgrade 4.80.9 → 4.90.8 with data: migrations run by `setup`, orders kept,
-  a new order afterwards. The upgraded schema matches a fresh 4.90.8 install
-  except for upstream details: two column defaults, an index order, and the
-  tables of plugins new in 4.90 (not installed on upgrades).
+- Upgrade 4.90.8 → 5.00.2 with data: migrations run by `setup`, orders,
+  settings and edited email templates kept, a new order afterwards, no
+  warnings in nopCommerce's log. After installing the news, forums and polls
+  plugins an old news item is shown, and the columns match a fresh 5.00.2
+  install except for the tables of a plugin that is new in 5.00 (PunchOut).
+- A backup with the database stopped or unreachable halfway is discarded and
+  reported.
+- Database password with symbols (`/ @ : # % + " ' \ ;`): install, backup
+  and restore.
 - HTTPS with `SITE_ADDRESS=shop.localhost` (links and secure cookies on
   `https://`; scheduled tasks fail on Caddy's internal certificate, see
   above); URL change and back; overrides: Traefik v3.6 routing with no host
@@ -374,7 +411,7 @@ Resource usage
 --------------
 
 Idle, after a few requests: nopCommerce ~400 MiB, PostgreSQL ~50 MiB, Caddy
-~13 MiB (about 470 MiB in total). Image ~660 MB.
+~13 MiB (about 480 MiB in total). Image ~760 MB.
 
 License
 -------

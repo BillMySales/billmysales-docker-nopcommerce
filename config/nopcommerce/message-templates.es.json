@@ -149,7 +149,7 @@
  },
  "Service.ContactUs": {
   "subject": "%Store.Name%. Contacto",
-  "body": "<p>\n%ContactUs.Body%\n</p>\n"
+  "body": "<p>\n%ContactUs.Body%\n</p>\n%ContactUs.CustomFields%\n"
  },
  "Service.ContactVendor": {
   "subject": "%Store.Name%. Contacto",
@@ -182,5 +182,45 @@
  "Wishlist.EmailAFriend": {
   "subject": "%Store.Name%. Te compartieron una lista de deseos",
   "body": "<p>\n<a href=\"%Store.URL%\"> %Store.Name%</a>\n<br />\n<br />\n%Wishlist.Email% estaba comprando en %Store.Name% y quiso compartir contigo su lista de deseos.\n<br />\n<br />\n<br />\nPara ver más, haz clic <a target=\"_blank\" href=\"%Wishlist.URLForCustomer%\">aquí</a>\n<br />\n<br />\n<br />\n%Wishlist.PersonalMessage%\n<br />\n<br />\n%Store.Name%\n</p>\n"
+ },
+ "ReturnRequest.WithdrawalLinkMessage": {
+  "subject": "%Store.Name%. Confirma tu solicitud de desistimiento",
+  "body": "<p>Recibimos tu solicitud de desistimiento.\nHaz clic en el <a href=\"%ReturnRequest.WithdrawalUrl%\">enlace</a> para confirmarla.\n</p>\n",
+  "replaces": "<p>We have received your withdrawal request.\nClick the <a href=\"%ReturnRequest.WithdrawalUrl%\">link</a> to confirm the request.\n</p>\n"
+ },
+ "NextRecurringPaymentNotification.CustomerNotification": {
+  "subject": "%Store.Name%. Aviso de próximo pago",
+  "body": "<p>\n<a href=\"%Store.URL%\">%Store.Name%</a>\n<br />\n<br />\nHola, %Customer.FullName%:\n<br />\nEl próximo pago del pedido <a href=\"%Order.OrderURLForCustomer%\" target=\"_blank\">%Order.OrderNumber%</a> se cobrará en %RecurringPayment.NextRecurringPaymentDelay% día(s).\n<br />\nAsegúrate de tener fondos suficientes en tu tarjeta para ese cobro.</p>\n",
+  "replaces": "<p>\n<a href=\"%Store.URL%\">%Store.Name%</a>\n<br />\n<br />\nHello %Customer.FullName%,\n<br />\nThe next payment for order <a href=\"%Order.OrderURLForCustomer%\" target=\"_blank\">%Order.OrderNumber%</a> will be debited in %RecurringPayment.NextRecurringPaymentDelay% day(s).\n<br />\nPlease make sure you have sufficient funds on your card for the upcoming debit.</p>\n"
+ },
+ "Reminders.AbandonedCartFollowUp1": {
+  "subject": "%Customer.FirstName%, dejaste productos en tu carrito",
+  "body": "<p>Hola, %Customer.FirstName%:</p>\n<p>Dejaste productos en tu carrito y te recordamos que puedes completar tu compra.</p>\n<p>Tu carrito tiene estos productos:</p>\n%ShoppingCart.Cart%\n<p>Visita tu <a href=\"%ShoppingCart.Url%\">carrito de compras</a> para completar tu pedido</p>",
+  "replaces": "<p>Hi %Customer.FirstName%,</p>\n<p>We noticed you left an item in your cart and this is a friendly reminder to complete your purchase.</p>\n<p>Your shopping cart currently contains the following items:</p>\n%ShoppingCart.Cart%\n<p>Please visit your <a href=\"%ShoppingCart.Url%\">shopping cart</a> to complete your order</p>"
+ },
+ "Reminders.AbandonedCartFollowUp2": {
+  "subject": "%Customer.FirstName%, ¿tuviste algún problema? ¿En qué te podemos ayudar?",
+  "body": "<p>Hola, %Customer.FirstName%:</p>\n<p>Dejaste una compra sin terminar:</p>\n%ShoppingCart.Cart%\n<p>Visita tu <a href=\"%ShoppingCart.Url%\">carrito de compras</a> para completar tu pedido</p>\n<p>¿Tuviste algún problema o tienes preguntas? Responde este correo y te ayudaremos.</p>",
+  "replaces": "<p>Hi %Customer.FirstName%,</p>\n<p>We noticed you left something at checkout:</p>\n%ShoppingCart.Cart%\n<p>Please visit your <a href=\"%ShoppingCart.Url%\">shopping cart</a> to complete your order</p>\n<p>Was there a problem or any questions? Please reply to this email and we will help you.</p>"
+ },
+ "Reminders.AbandonedCartFollowUp3": {
+  "subject": "%Customer.FirstName%, dejaste productos en tu carrito",
+  "body": "<p>Hola, %Customer.FirstName%:</p>\n<p>Dejaste productos en tu carrito y te recordamos que puedes completar tu compra.</p>\n<p>Tu carrito tiene estos productos:</p>\n%ShoppingCart.Cart%\n<p>Visita tu <a href=\"%ShoppingCart.Url%\">carrito de compras</a> para completar tu pedido</p>",
+  "replaces": "<p>Hi %Customer.FirstName%,</p>\n<p>We noticed you left an item in your cart and this is a friendly reminder to complete your purchase.</p>\n<p>Your shopping cart currently contains the following items:</p>\n%ShoppingCart.Cart%\n<p>Please visit your <a href=\"%ShoppingCart.Url%\">shopping cart</a> to complete your order</p>"
+ },
+ "Reminders.PendingOrderFollowUp1": {
+  "subject": "Tu pedido está pendiente de pago",
+  "body": "<h1>Tu pedido está pendiente de pago</h1>\n<p>Hola, %Order.CustomerFullName%:</p>\n<p>Aún no registramos el pago de tu pedido en <a href=\"%Store.URL%\">%Store.Name%</a></p>\n<p>Este es el resumen del pedido:</p>\n<p></p>\n<p>Nombre: %Order.CustomerFullName% (%Order.CustomerEmail%)</p>\n<p>Número de pedido: %Order.OrderNumber%</p>\n<p>Fecha del pedido: %Order.CreatedOn%</p>\n<p>Productos:</p>\n%Order.Product(s)%\n<p>Para completar tu pedido:</p>\n<p>Visita nuestro sitio y haz un nuevo pedido.</p>",
+  "replaces": "<h1>You haven’t completed the order</h1>\n<p>Dear %Order.CustomerFullName%,</p>\n<p>We noticed that you haven’t completed the payment for your order on <a href=\"%Store.URL%\">%Store.Name%</a></p>\n<p>Below is the summary of the order:</p>\n<p></p>\n<p>Name: %Order.CustomerFullName% (%Order.CustomerEmail%)</p>\n<p>Order Number: %Order.OrderNumber%</p>\n<p>Date Ordered: %Order.CreatedOn%</p>\n<p>Product(s):</p>\n%Order.Product(s)%\n<p>To complete your order:</p>\n<p>Go to our website and place a new order.</p>"
+ },
+ "Reminders.PendingOrderFollowUp2": {
+  "subject": "Aún no recibimos el pago de tu pedido",
+  "body": "<h1>Tu pedido está pendiente de pago</h1>\n<p>Hola, %Order.CustomerFullName%:</p>\n<p>Aún no registramos el pago de tu pedido en <a href=\"%Store.URL%\">%Store.Name%</a></p>\n<p>Este es el resumen del pedido:</p>\n<p></p>\n<p>Nombre: %Order.CustomerFullName% (%Order.CustomerEmail%)</p>\n<p>Número de pedido: %Order.OrderNumber%</p>\n<p>Fecha del pedido: %Order.CreatedOn%</p>\n<p>Productos:</p>\n%Order.Product(s)%\n<p>Para completar tu pedido:</p>\n<p>Entra <a href=\"%Order.OrderURLForCustomer%\">al detalle de tu pedido</a> y haz clic en el botón \"Reintentar el pago\".</p>",
+  "replaces": "<h1>You haven’t completed the order</h1>\n<p>Dear %Order.CustomerFullName%,</p>\n<p>We noticed that you haven’t completed the payment for your order on <a href=\"%Store.URL%\">%Store.Name%</a></p>\n<p>Below is the summary of the order:</p>\n<p></p>\n<p>Name: %Order.CustomerFullName% (%Order.CustomerEmail%)</p>\n<p>Order Number: %Order.OrderNumber%</p>\n<p>Date Ordered: %Order.CreatedOn%</p>\n<p>Product(s):</p>\n%Order.Product(s)%\n<p>To complete your order:</p>\n<p>Go to your order details <a href=\"%Order.OrderURLForCustomer%\">here</a> and click the \"Retry payment\" button.</p>"
+ },
+ "Reminders.RegistrationFollowUp": {
+  "subject": "Tu registro en %Store.Name%",
+  "body": "<h1>Confirma tu correo</h1>\n<p>Recibes este mensaje porque te registraste en nuestro sitio. Confirma tu dirección de correo con el siguiente enlace:</p>\n<p><a href=\"%Customer.AccountActivationURL%\">%Customer.AccountActivationURL%</a></p>\n<p>Este paso confirma que el correo es tuyo y da más seguridad a tu cuenta.</p>\n<p>¡Gracias!</p>",
+  "replaces": "<h1>Confirm your email</h1>\n<p>You’re receiving this message because you recently signed up on our website. Please confirm your email address by clicking the link below:</p>\n<p><a href=\"%Customer.AccountActivationURL%\">%Customer.AccountActivationURL%</a></p>\n<p>This step adds extra security to your business by verifying you own this email.</p>\n<p>Thank You!</p>"
  }
 }

@@ -7,9 +7,13 @@
 # official image (nothing is compiled) and puts it on the current
 # mcr.microsoft.com/dotnet/aspnet image, with the same native packages from
 # Alpine's stable repositories, running as the image's `app` user (1654).
-ARG NOP_VERSION=4.90.8
-ARG DOTNET_VERSION=9.0
+ARG NOP_VERSION=5.00.2
+ARG DOTNET_VERSION=10.0
 FROM nopcommerceteam/nopcommerce:${NOP_VERSION} AS nop
+# Native libraries for Windows and macOS (~450 MB in 5.00), and developer
+# leftovers (appsettings.json/plugins.json of local test installs), which must
+# never reach an installation.
+RUN rm -rf /app/runtimes/win* /app/runtimes/osx* /app/App_Data/*.zip
 
 FROM mcr.microsoft.com/dotnet/aspnet:${DOTNET_VERSION}-alpine
 ARG NOP_VERSION
@@ -24,10 +28,7 @@ ENV DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=false
 WORKDIR /app
 COPY --from=nop --chown=app:app /app /app
 
-# Developer leftovers of the official image (appsettings.json/plugins.json
-# of local test installs) must never reach an installation.
 RUN set -eux; \
-    rm -f /app/App_Data/*.zip; \
     # The image's App_Data, copied to the app_data volume by setup (the
     # volume keeps the installation's appsettings.json, plugins.json and
     # DataProtection keys).

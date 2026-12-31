@@ -14,8 +14,8 @@
 #   unpublished), time zone, prices including tax or not, tax categories
 #   "Afecto" (NOP_TAX_RATE) and "Exento" instead of the installer's (Books,
 #   Apparel...), only the "Check / money order" payment method (the
-#   installer also enables PayPal, unconfigured, and "Manual", which stores
-#   card numbers), one free shipping method. With a Spanish culture, also:
+#   installer also enables PayPal, unconfigured), one free shipping method,
+#   reminder emails to customers off. With a Spanish culture, also:
 #   Spanish names ("Despacho", the payment method as "Transferencia
 #   bancaria") and email templates (config/nopcommerce); English names
 #   ("Taxable", "Exempt", "Shipping") otherwise. For Chile (CL), postal
@@ -26,7 +26,9 @@
 #   Host and caches them: a request with another Host, even the internal
 #   healthcheck's, gave every visitor its image URLs); the sample slider's
 #   links, which the installer stores with setup's internal URL, made
-#   relative.
+#   relative; with a Spanish store, Spanish texts for the email templates
+#   that an upgrade added in English; texts missing in a language (new in an
+#   upgrade), in English.
 set -eu
 
 sql_quote() { printf "'%s'" "$(printf '%s' "$1" | sed "s/'/''/g")"; }
@@ -118,6 +120,12 @@ SQL
         set_setting tax.taxprovider.fixedorbycountrystatezip.taxcategoryid1 "${NOP_TAX_RATE:-0}"
         set_setting tax.taxprovider.fixedorbycountrystatezip.taxcategoryid2 0
         set_setting paymentsettings.activepaymentmethodsystemnames Payments.CheckMoneyOrder
+        # Reminder emails to customers off, as nopCommerce leaves them on an
+        # upgrade (the installer turns them on): an unpaid order's tells the
+        # customer to order again, also while a bank transfer is confirmed.
+        set_setting remindersettings.abandonedcartenabled False
+        set_setting remindersettings.pendingordersenabled False
+        set_setting remindersettings.incompleteregistrationenabled False
         set_setting shippingratecomputationmethod.fixedbyweightbytotal.rate.shippingmethodid1 0
         if [ "${spanish}" = true ]; then
             # "Check / money order" used as a bank transfer.
@@ -179,8 +187,35 @@ UPDATE "EmailAccount" SET
     -- per run, so nothing would ever be sent.
     "MaxNumberOfEmails" = CASE WHEN "MaxNumberOfEmails" < 1 THEN 50 ELSE "MaxNumberOfEmails" END
     WHERE "Id" = ${account:-1};
-COMMIT;
 SQL
+
+# Texts an upgrade adds only in English: copied to the other languages, which
+# would show their internal names. Importing a newer language pack in the admin
+# replaces them.
+cat >> "${sql}" <<SQL
+INSERT INTO "LocaleStringResource" ("LanguageId", "ResourceName", "ResourceValue")
+    SELECT l."Id", r."ResourceName", r."ResourceValue"
+    FROM "LocaleStringResource" r CROSS JOIN "Language" l
+    WHERE r."LanguageId" = (SELECT min("Id") FROM "Language" WHERE "LanguageCulture" = 'en-US')
+        AND l."Id" <> r."LanguageId" AND NOT EXISTS (SELECT 1 FROM "LocaleStringResource" o
+            WHERE o."LanguageId" = l."Id" AND o."ResourceName" = r."ResourceName");
+SQL
+
+# Spanish texts for the email templates an upgrade adds (in English), when the
+# store is in Spanish. "replaces" is the English body: a template edited in
+# the admin is different and stays.
+if [ "${NOP_EMAILS_SPANISH:-true}" = true ]; then
+    cat >> "${sql}" <<SQL
+\\set templates \`cat /usr/local/share/stack/config/nopcommerce/message-templates.es.json\`
+UPDATE "MessageTemplate" m
+    SET "Subject" = t.value->>'subject', "Body" = t.value->>'body'
+    FROM json_each(:'templates'::json) t
+    WHERE m."Name" = t.key AND m."Body" = t.value->>'replaces'
+        AND EXISTS (SELECT 1 FROM "Store" s JOIN "Language" l ON l."Id" = s."DefaultLanguageId"
+            WHERE l."LanguageCulture" LIKE 'es-%');
+SQL
+fi
+echo "COMMIT;" >> "${sql}"
 
 psql -XAq -v ON_ERROR_STOP=1 -f "${sql}"
 rm -f "${sql}"

@@ -21,12 +21,12 @@ x-logging: &logging
 
 # The nopCommerce image (image/Dockerfile), shared by setup and nop.
 x-nop: &nop
-  image: ${NOP_IMAGE:-nopcommerce-stack}:${NOP_VERSION:-4.90.8}-dotnet${DOTNET_VERSION:-9.0}
+  image: ${NOP_IMAGE:-nopcommerce-stack}:${NOP_VERSION:-5.00.2}-dotnet${DOTNET_VERSION:-10.0}
   build:
     context: ./image
     args:
-      NOP_VERSION: ${NOP_VERSION:-4.90.8}
-      DOTNET_VERSION: ${DOTNET_VERSION:-9.0}
+      NOP_VERSION: ${NOP_VERSION:-5.00.2}
+      DOTNET_VERSION: ${DOTNET_VERSION:-10.0}
   logging: *logging
 
 x-nop-env: &nop-env
@@ -231,7 +231,7 @@ services:
   # Optional (profile "mailpit", development): catches all outgoing mail.
   # Set SMTP_HOST=mailpit and SMTP_PORT=1025; web UI on MAILPIT_PORT.
   mailpit:
-    image: axllent/mailpit:${MAILPIT_VERSION:-v1.31}
+    image: axllent/mailpit:${MAILPIT_VERSION:-v1.35}
     profiles: ["mailpit"]
     restart: unless-stopped
     logging: *logging
