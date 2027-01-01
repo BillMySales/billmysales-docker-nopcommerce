@@ -1,0 +1,3237 @@
+{
+  "resources": {
+    "account.associatedexternalauth.emailalreadyexists": {
+      "replaces": "Ya se ha registrado un usuario con el correo electrónico especificado. Si esta es su cuenta, y desea asociarla con el registro externo ' {0} ', por favor inicie sesión en primer lugar.",
+      "text": "Ya se ha registrado un usuario con el correo electrónico especificado. Si esta es su cuenta, y desea asociarla con el registro externo '{0}', por favor inicie sesión en primer lugar."
+    },
+    "account.associatedexternalauth.or": {
+      "replaces": "o",
+      "text": "- o -"
+    },
+    "account.avatar.maximumuploadedfilesize": {
+      "replaces": "Tamaño máximo de avatar es {0} bytes",
+      "text": "El tamaño máximo del avatar es {0} bytes"
+    },
+    "account.avatar.uploadrules": {
+      "replaces": "Avatar debe estar en formato GIF o JPEG con el tamaño máximo de 20 KB",
+      "text": "El avatar debe estar en formato GIF o JPEG y pesar 20 KB como máximo"
+    },
+    "account.backinstocksubscriptions": {
+      "replaces": "Volver a las suscripciones en stock",
+      "text": "Avisos de reposición"
+    },
+    "account.backinstocksubscriptions.nosubscriptions": {
+      "replaces": "Actualmente no está suscrito a ninguna lista de notificaciones de back in stock",
+      "text": "No tiene avisos de reposición"
+    },
+    "account.changepassword.errors.emailisnotprovided": {
+      "replaces": "No se introduce el correo electrónico",
+      "text": "No se ingresó el correo electrónico"
+    },
+    "account.changepassword.errors.oldpassworddoesntmatch": {
+      "replaces": "La contraseña antigua no coincide",
+      "text": "La contraseña actual no coincide"
+    },
+    "account.changepassword.errors.passwordisnotprovided": {
+      "replaces": "No se introduce la contraseña",
+      "text": "No se ingresó la contraseña"
+    },
+    "account.changepassword.errors.passwordmatcheswithprevious": {
+      "replaces": "Has introducido la contraseña que es la misma que una de las últimas contraseñas que utilizaste. Por favor, cree una nueva contraseña.",
+      "text": "La contraseña es igual a una de las últimas que usó. Por favor, cree una nueva."
+    },
+    "account.changepassword.fields.oldpassword": {
+      "replaces": "Contraseña antigua",
+      "text": "Contraseña actual"
+    },
+    "account.changepassword.fields.oldpassword.required": {
+      "replaces": "Se requiere una contraseña antigua.",
+      "text": "Se requiere la contraseña actual."
+    },
+    "account.customerorders": {
+      "replaces": "Órdenes",
+      "text": "Pedidos"
+    },
+    "account.customerorders.recurringorders.initialorder": {
+      "replaces": "Orden inicial",
+      "text": "Pedido inicial"
+    },
+    "account.customerorders.recurringorders.viewinitialorder": {
+      "replaces": "Ver pedido (número de pedido-{0})",
+      "text": "Ver pedido (número de pedido: {0})"
+    },
+    "account.customerorders.returnitems": {
+      "replaces": "Devolver artículo (s)",
+      "text": "Devolver artículo(s)"
+    },
+    "account.customerorders.withdrawitems": {
+      "replaces": "Retirar contrato",
+      "text": "Desistir de la compra"
+    },
+    "account.customerproductreviews": {
+      "replaces": "Mis valoraciones de productos",
+      "text": "Mis opiniones de productos"
+    },
+    "account.customerproductreviews.norecords": {
+      "replaces": "Aún no has escrito ninguna opiniones",
+      "text": "Aún no ha escrito ninguna opinión"
+    },
+    "account.customerproductreviews.productreviewfor": {
+      "replaces": "Revisión de producto para",
+      "text": "Opinión sobre"
+    },
+    "account.customerreturnrequests.reason": {
+      "replaces": "Razón de la vuelta:",
+      "text": "Motivo de la devolución:"
+    },
+    "account.customerreturnrequests.title": {
+      "replaces": "Return # {0}-{1}",
+      "text": "Devolución #{0} - {1}"
+    },
+    "account.customerreturnrequests.withdrawal.title": {
+      "replaces": "Retiro #{0} - {1}",
+      "text": "Desistimiento #{0} - {1}"
+    },
+    "account.customerreturnrequests.withdrawals": {
+      "replaces": "Retiros",
+      "text": "Desistimientos"
+    },
+    "account.fields.acceptprivacypolicy.read": {
+      "replaces": "leer",
+      "text": "(leer)"
+    },
+    "account.fields.firstname": {
+      "replaces": "Primer nombre",
+      "text": "Nombre"
+    },
+    "account.fields.firstname.required": {
+      "replaces": "Se requiere el primer nombre.",
+      "text": "Se requiere el nombre."
+    },
+    "account.fields.stateprovince": {
+      "replaces": "Estado/provincia",
+      "text": "Región / provincia"
+    },
+    "account.fields.stateprovince.required": {
+      "replaces": "Se requiere estado/provincia",
+      "text": "Se requiere la región / provincia"
+    },
+    "account.fields.streetaddress": {
+      "replaces": "Dirección de la calle",
+      "text": "Dirección"
+    },
+    "account.fields.streetaddress.required": {
+      "replaces": "La dirección de la calle es obligatoria",
+      "text": "La dirección es obligatoria"
+    },
+    "account.fields.streetaddress2": {
+      "replaces": "Dirección de la calle 2",
+      "text": "Dirección 2"
+    },
+    "account.fields.streetaddress2.required": {
+      "replaces": "La dirección de la calle 2 es obligatoria",
+      "text": "La dirección 2 es obligatoria"
+    },
+    "account.fields.vatnumber.required": {
+      "replaces": "Se requiere el número de VAT",
+      "text": "Se requiere el número de IVA"
+    },
+    "account.gdpr": {
+      "replaces": "Herramientas GDPR",
+      "text": "Datos personales (GDPR)"
+    },
+    "account.gdpr.export.button": {
+      "replaces": "Exportación",
+      "text": "Exportar"
+    },
+    "account.impersonatedas": {
+      "replaces": "Impersonado como {0}",
+      "text": "Sesión iniciada como {0}"
+    },
+    "account.impersonatedas.finish": {
+      "replaces": "finalizar sesión imitada",
+      "text": "finalizar la sesión como cliente"
+    },
+    "account.login": {
+      "replaces": "Inicia sesión",
+      "text": "Iniciar sesión"
+    },
+    "account.login.checkoutasguest": {
+      "replaces": "Checkout como invitado",
+      "text": "Comprar como invitado"
+    },
+    "account.login.checkoutasguestorregister": {
+      "replaces": "Checkout como huésped o registro",
+      "text": "Comprar como invitado o registrarse"
+    },
+    "account.login.fields.rememberme": {
+      "replaces": "¿Me recuerdas?",
+      "text": "¿Recordarme?"
+    },
+    "account.login.loginbutton": {
+      "replaces": "Inicia sesión",
+      "text": "Iniciar sesión"
+    },
+    "account.login.newcustomertext": {
+      "replaces": "Al crear una cuenta en nuestro sitio web, podrás comprar más rápido, estar al día sobre el estado de un pedido y consultar sus operaciones anteriores.",
+      "text": "Con una cuenta en nuestro sitio podrá comprar más rápido, seguir el estado de sus pedidos y revisar sus compras anteriores."
+    },
+    "account.login.returningcustomer": {
+      "replaces": "Cliente que regresa",
+      "text": "Ya soy cliente"
+    },
+    "account.login.welcome": {
+      "replaces": "¡ Bienvenido, por favor, Regístrate!",
+      "text": "¡Bienvenido! Inicie sesión"
+    },
+    "account.login.wrongcredentials.deleted": {
+      "replaces": "El cliente se borra",
+      "text": "El cliente está eliminado"
+    },
+    "account.passwordrecovery.passwordalreadyhasbeenchanged": {
+      "replaces": "Su contraseña ya ha sido cambiada. Para cambiarlo una vez más, es necesario volver a recuperar la contraseña.",
+      "text": "Su contraseña ya ha sido cambiada. Para cambiarla otra vez, vuelva a solicitar la recuperación."
+    },
+    "account.passwordrecovery.wrongtoken": {
+      "replaces": "Token de recuperación de contraseña incorrecto",
+      "text": "El enlace de recuperación de contraseña no es válido"
+    },
+    "account.register": {
+      "replaces": "Registro",
+      "text": "Registrarse"
+    },
+    "account.register.button": {
+      "replaces": "Registro",
+      "text": "Registrarse"
+    },
+    "account.register.errors.passwordisnotprovided": {
+      "replaces": "No se proporciona la contraseña",
+      "text": "No se ingresó la contraseña"
+    },
+    "account.register.result.adminapproval": {
+      "replaces": "Su cuenta se activará después de aprobar por el administrador.",
+      "text": "Su cuenta se activará cuando la apruebe un administrador."
+    },
+    "account.register.result.disabled": {
+      "replaces": "No se permite el registro. Puede editarla en el área de administración.",
+      "text": "No se permite el registro."
+    },
+    "account.register.result.standard": {
+      "replaces": "Su registro se completó",
+      "text": "Su registro se ha completado"
+    },
+    "account.subscribetonewsletter": {
+      "replaces": "Suscribirse al newsletter",
+      "text": "Suscribirse al boletín"
+    },
+    "account.vendorinfo.picture.errormessage": {
+      "replaces": "Puede Agregar solo archivo de imagen",
+      "text": "Solo puede agregar un archivo de imagen"
+    },
+    "activitylog.addnewcategory": {
+      "replaces": "Se agregó una nueva categoría (' {0} ')",
+      "text": "Se agregó una nueva categoría ('{0}')"
+    },
+    "activitylog.addnewcheckoutattribute": {
+      "replaces": "Se agregó un nuevo atributo Checkout (' {0} ')",
+      "text": "Se agregó un nuevo atributo Checkout ('{0}')"
+    },
+    "activitylog.addnewcustomerrole": {
+      "replaces": "Se agregó un nuevo rol de cliente (' {0} ')",
+      "text": "Se agregó un nuevo rol de cliente ('{0}')"
+    },
+    "activitylog.addnewdiscount": {
+      "replaces": "Se agregó un nuevo descuento (' {0} ')",
+      "text": "Se agregó un nuevo descuento ('{0}')"
+    },
+    "activitylog.addnewgiftcard": {
+      "replaces": "Se ha añadido una nueva tarjeta de regalo (' {0} ')",
+      "text": "Se ha añadido una nueva tarjeta de regalo ('{0}')"
+    },
+    "activitylog.addnewmanufacturer": {
+      "replaces": "Se agregó un nuevo fabricante (' {0} ')",
+      "text": "Se agregó un nuevo fabricante ('{0}')"
+    },
+    "activitylog.addnewproduct": {
+      "replaces": "Se ha añadido un nuevo producto (' {0} ')",
+      "text": "Se ha añadido un nuevo producto ('{0}')"
+    },
+    "activitylog.addnewproductattribute": {
+      "replaces": "Se agregó un nuevo atributo de producto (' {0} ')",
+      "text": "Se agregó un nuevo atributo de producto ('{0}')"
+    },
+    "activitylog.addnewsetting": {
+      "replaces": "Se agregó una nueva configuración (' {0} ')",
+      "text": "Se agregó una nueva configuración ('{0}')"
+    },
+    "activitylog.addnewspecattribute": {
+      "replaces": "Se agregó un nuevo atributo de especificación (' {0} ')",
+      "text": "Se agregó un nuevo atributo de especificación ('{0}')"
+    },
+    "activitylog.addnewtopic": {
+      "replaces": "Se agregó un nuevo tema (' {0} ')",
+      "text": "Se agregó un nuevo tema ('{0}')"
+    },
+    "activitylog.deletecategory": {
+      "replaces": "Eliminado una categoría (' {0} ')",
+      "text": "Eliminado una categoría ('{0}')"
+    },
+    "activitylog.deletecheckoutattribute": {
+      "replaces": "Eliminado un atributo de retirada (' {0} ')",
+      "text": "Eliminado un atributo de retirada ('{0}')"
+    },
+    "activitylog.deletecustomerrole": {
+      "replaces": "Eliminado un rol de cliente (' {0} ')",
+      "text": "Eliminado un rol de cliente ('{0}')"
+    },
+    "activitylog.deletediscount": {
+      "replaces": "Eliminado un descuento (' {0} ')",
+      "text": "Eliminado un descuento ('{0}')"
+    },
+    "activitylog.deletegiftcard": {
+      "replaces": "Se eliminó una tarjeta de regalo (' {0} ')",
+      "text": "Se eliminó una tarjeta de regalo ('{0}')"
+    },
+    "activitylog.deletemanufacturer": {
+      "replaces": "Eliminado un fabricante (' {0} ')",
+      "text": "Eliminado un fabricante ('{0}')"
+    },
+    "activitylog.deleteproduct": {
+      "replaces": "Eliminado un producto (' {0} ')",
+      "text": "Eliminado un producto ('{0}')"
+    },
+    "activitylog.deleteproductattribute": {
+      "replaces": "Eliminado un atributo de producto (' {0} ')",
+      "text": "Eliminado un atributo de producto ('{0}')"
+    },
+    "activitylog.deletesetting": {
+      "replaces": "Borrado de una configuración (' {0} ')",
+      "text": "Borrado de una configuración ('{0}')"
+    },
+    "activitylog.deletespecattribute": {
+      "replaces": "Eliminado un atributo de especificación (' {0} ')",
+      "text": "Eliminado un atributo de especificación ('{0}')"
+    },
+    "activitylog.deletetopic": {
+      "replaces": "Eliminado un tema (' {0} ')",
+      "text": "Eliminado un tema ('{0}')"
+    },
+    "activitylog.editcategory": {
+      "replaces": "Edición de una categoría (' {0} ')",
+      "text": "Edición de una categoría ('{0}')"
+    },
+    "activitylog.editcheckoutattribute": {
+      "replaces": "Se ha editado un atributo de retirada (' {0} ')",
+      "text": "Se ha editado un atributo de retirada ('{0}')"
+    },
+    "activitylog.editcustomerrole": {
+      "replaces": "Editar un rol de cliente (' {0} ')",
+      "text": "Editar un rol de cliente ('{0}')"
+    },
+    "activitylog.editdiscount": {
+      "replaces": "Edición de un descuento (' {0} ')",
+      "text": "Edición de un descuento ('{0}')"
+    },
+    "activitylog.editgiftcard": {
+      "replaces": "Edición de una tarjeta de regalo (' {0} ')",
+      "text": "Edición de una tarjeta de regalo ('{0}')"
+    },
+    "activitylog.editmanufacturer": {
+      "replaces": "Edición de un fabricante (' {0} ')",
+      "text": "Edición de un fabricante ('{0}')"
+    },
+    "activitylog.editplugin": {
+      "replaces": "Editado un plugin (FriendlyName: ' {0} ')",
+      "text": "Editado un plugin (FriendlyName: '{0}')"
+    },
+    "activitylog.editproduct": {
+      "replaces": "Edición de un producto (' {0} ')",
+      "text": "Edición de un producto ('{0}')"
+    },
+    "activitylog.editproductattribute": {
+      "replaces": "Editar un atributo de producto (' {0} ')",
+      "text": "Editar un atributo de producto ('{0}')"
+    },
+    "activitylog.editspecattribute": {
+      "replaces": "Editar un atributo de especificación (' {0} ')",
+      "text": "Editar un atributo de especificación ('{0}')"
+    },
+    "activitylog.edittopic": {
+      "replaces": "Edición de un tema (' {0} ')",
+      "text": "Edición de un tema ('{0}')"
+    },
+    "activitylog.publicstore.addproductreview": {
+      "replaces": "Se agregó una revisión de producto (' {0} ')",
+      "text": "Se agregó una revisión de producto ('{0}')"
+    },
+    "activitylog.publicstore.addtocomparelist": {
+      "replaces": "Se ha añadido un producto para comparar la lista (' {0} ')",
+      "text": "Se ha añadido un producto para comparar la lista ('{0}')"
+    },
+    "activitylog.publicstore.addtoshoppingcart": {
+      "replaces": "Se ha añadido un producto al carrito de la compra (' {0} ')",
+      "text": "Se ha añadido un producto al carrito de la compra ('{0}')"
+    },
+    "activitylog.publicstore.addtowishlist": {
+      "replaces": "Se ha añadido un producto a la lista de deseos (' {0} ')",
+      "text": "Se ha añadido un producto a la lista de deseos ('{0}')"
+    },
+    "activitylog.publicstore.sendpm": {
+      "replaces": "Enviado PM al cliente (' {0} ')",
+      "text": "Enviado PM al cliente ('{0}')"
+    },
+    "activitylog.publicstore.viewcategory": {
+      "replaces": "Tienda pública. Vista de una página de detalles de categoría (' {0} ')",
+      "text": "Tienda pública. Vista de una página de detalles de categoría ('{0}')"
+    },
+    "activitylog.publicstore.viewmanufacturer": {
+      "replaces": "Tienda pública. Vista de una página de detalles del fabricante (' {0} ')",
+      "text": "Tienda pública. Vista de una página de detalles del fabricante ('{0}')"
+    },
+    "activitylog.publicstore.viewproduct": {
+      "replaces": "Tienda pública. Vista de una página de detalles del producto (' {0} ')",
+      "text": "Tienda pública. Vista de una página de detalles del producto ('{0}')"
+    },
+    "activitylog.uploadnewplugin": {
+      "replaces": "Se ha cargado un nuevo plugin (FriendlyName: ' {0} ')",
+      "text": "Se ha cargado un nuevo plugin (FriendlyName: '{0}')"
+    },
+    "activitylog.uploadnewtheme": {
+      "replaces": "Se ha cargado un nuevo tema (FriendlyName: ' {0} ')",
+      "text": "Se ha cargado un nuevo tema (FriendlyName: '{0}')"
+    },
+    "address.fields.firstname": {
+      "replaces": "Primer nombre",
+      "text": "Nombre"
+    },
+    "address.fields.firstname.required": {
+      "replaces": "Se requiere el primer nombre.",
+      "text": "Se requiere el nombre."
+    },
+    "address.fields.stateprovince": {
+      "replaces": "Estado/provincia",
+      "text": "Región / provincia"
+    },
+    "address.fields.stateprovince.required": {
+      "replaces": "Se requiere estado/provincia.",
+      "text": "Se requiere la región / provincia."
+    },
+    "address.selectstate": {
+      "replaces": "Seleccione el estado",
+      "text": "Seleccione la región / provincia"
+    },
+    "admin": {
+      "replaces": "Admininstrador",
+      "text": "Administrador"
+    },
+    "admin.catalog.products.fields.pricelists.nopricelist": {
+      "replaces": "No price lists",
+      "text": "No hay listas de precios"
+    },
+    "admin.catalog.products.fields.sku.reserved": {
+      "replaces": "La SKU introducida ya está reservada para el producto ' {0} '",
+      "text": "La SKU introducida ya está reservada para el producto '{0}'"
+    },
+    "admin.catalog.products.productattributes.attributecombinations.fields.sku.reserved": {
+      "replaces": "La SKU introducida ya está reservada para una de las combinaciones del producto ' {0} '",
+      "text": "La SKU introducida ya está reservada para una de las combinaciones del producto '{0}'"
+    },
+    "admin.configuration.plugins.upload.hint2": {
+      "replaces": "O debe tener el archivo ' {0} ' con la estructura de archivo (en caso de que el archivo tenga muchos plugins y temas).",
+      "text": "O debe tener el archivo '{0}' con la estructura de archivo (en caso de que el archivo tenga muchos plugins y temas)."
+    },
+    "admin.configuration.settings.customeruser.blocktitle.privatemessage": {
+      "replaces": "Private messages",
+      "text": "Mensajes privados"
+    },
+    "admin.configuration.settings.generalcommon.customheadtags.hint": {
+      "replaces": "Introduzca aquí una etiqueta (s) <head> personalizada. Por ejemplo, alguna etiqueta <meta> personalizada. O deje vacío si ignora esta configuración.",
+      "text": "Introduzca aquí una etiqueta(s) <head> personalizada. Por ejemplo, alguna etiqueta <meta> personalizada. O deje vacío si ignora esta configuración."
+    },
+    "admin.configuration.settings.generalcommon.sitemap.instructions": {
+      "replaces": "<p> Esta configuración no se aplica a sitemap.xml, solo a su mapa del sitio. Puede configurar la generación del sitemap.xml en <a href=\"{0}\"> toda la página de configuración </a></p>",
+      "text": "<p> Esta configuración no se aplica a sitemap.xml, solo a su mapa del sitio. Puede configurar la generación del sitemap.xml en <a href=\"{0}\">toda la página de configuración</a></p>"
+    },
+    "admin.configuration.settings.media.picturepath.notgrantedpermission": {
+      "replaces": "La cuenta ' {0} ' no se concede con el permiso Modify en la carpeta ' {1} '. Por favor, configure estos permisos.",
+      "text": "La cuenta '{0}' no se concede con el permiso Modify en la carpeta '{1}'. Por favor, configure estos permisos."
+    },
+    "admin.configuration.shipping.restrictions.description": {
+      "replaces": "Marque la casilla (s) para el país o países en los que desea que el método de envío no esté disponible.",
+      "text": "Marque la casilla(s) para el país o países en los que desea que el método de envío no esté disponible."
+    },
+    "admin.contentmanagement.topics.list.searchkeywords.hint": {
+      "replaces": "Buscar tema (s) por palabras clave específicas.",
+      "text": "Buscar tema(s) por palabras clave específicas."
+    },
+    "admin.orders.fields.partialrefund.orderinfo": {
+      "replaces": "Reembolso parcial del pedido # {0}",
+      "text": "Reembolso parcial del pedido #{0}"
+    },
+    "admin.orders.products.addnew.title1": {
+      "replaces": "Agregar un nuevo producto a la orden # {0}",
+      "text": "Agregar un nuevo producto a la orden #{0}"
+    },
+    "admin.orders.products.addnew.title2": {
+      "replaces": "Agregar el producto ' {0} ' al pedido # {1}",
+      "text": "Agregar el producto '{0}' al pedido #{1}"
+    },
+    "admin.orders.products.giftcards": {
+      "replaces": "Tarjeta (s) de regalo",
+      "text": "Tarjeta(s) de regalo"
+    },
+    "admin.orders.products.returnrequests": {
+      "replaces": "Solicitud (s) de devolución",
+      "text": "Solicitud(s) de devolución"
+    },
+    "admin.orders.shipments.addnew.title": {
+      "replaces": "Agregar un nuevo envío al pedido # {0}",
+      "text": "Agregar un nuevo envío al pedido #{0}"
+    },
+    "admin.stockquantityhistory.messages.cancelorder": {
+      "replaces": "La cantidad de existencias se ha aumentado cancelando el pedido # {0}",
+      "text": "La cantidad de existencias se ha aumentado cancelando el pedido #{0}"
+    },
+    "admin.stockquantityhistory.messages.copyproduct": {
+      "replaces": "La cantidad de existencias se ha editado copiando el producto # {0}",
+      "text": "La cantidad de existencias se ha editado copiando el producto #{0}"
+    },
+    "admin.stockquantityhistory.messages.deleteorder": {
+      "replaces": "La cantidad de existencias se ha aumentado eliminando el orden # {0}",
+      "text": "La cantidad de existencias se ha aumentado eliminando el orden #{0}"
+    },
+    "admin.stockquantityhistory.messages.deleteorderitem": {
+      "replaces": "La cantidad de existencias se ha aumentado eliminando un artículo de pedido del pedido # {0}",
+      "text": "La cantidad de existencias se ha aumentado eliminando un artículo de pedido del pedido #{0}"
+    },
+    "admin.stockquantityhistory.messages.deleteshipment": {
+      "replaces": "La cantidad de existencias se ha aumentado eliminando un envío del pedido # {0}",
+      "text": "La cantidad de existencias se ha aumentado eliminando un envío del pedido #{0}"
+    },
+    "admin.stockquantityhistory.messages.editorder": {
+      "replaces": "La cantidad de existencias se ha modificado editando el pedido # {0}",
+      "text": "La cantidad de existencias se ha modificado editando el pedido #{0}"
+    },
+    "admin.stockquantityhistory.messages.placeorder": {
+      "replaces": "La cantidad de existencias se ha reducido colocando el pedido # {0}",
+      "text": "La cantidad de existencias se ha reducido colocando el pedido #{0}"
+    },
+    "admin.stockquantityhistory.messages.ship": {
+      "replaces": "La cantidad de existencias se ha reducido cuando se envió un artículo de pedido de la orden # {0}",
+      "text": "La cantidad de existencias se ha reducido cuando se envió un artículo de pedido de la orden #{0}"
+    },
+    "admin.system.warnings.directorypermission.wrong": {
+      "replaces": "La cuenta ' {0} ' no se concede con el permiso Modify en la carpeta ' {1} '. Por favor, configure estos permisos.",
+      "text": "La cuenta '{0}' no se concede con el permiso Modify en la carpeta '{1}'. Por favor, configure estos permisos."
+    },
+    "admin.system.warnings.errors": {
+      "replaces": "La tienda tiene algún error (s) o ADVERTENCIA (s). Por favor, encuentre más información en la página advertencias.",
+      "text": "La tienda tiene errores o advertencias. Encuentre más información en la página de <a href=\"{0}\">advertencias</a>"
+    },
+    "admin.system.warnings.filepermission.wrong": {
+      "replaces": "La cuenta ' {0} ' no se concede con el permiso de modificación en el archivo ' {1} '. Por favor, configure estos permisos.",
+      "text": "La cuenta '{0}' no se concede con el permiso de modificación en el archivo '{1}'. Por favor, configure estos permisos."
+    },
+    "admin.system.warnings.url.reserved": {
+      "replaces": "El nombre de página introducido ya existe, por lo que será reemplazado por ' {0} '",
+      "text": "El nombre de página introducido ya existe, por lo que será reemplazado por '{0}'"
+    },
+    "artificialintelligence.createproductfailed": {
+      "replaces": "<p style='color:red'>La solicitud al servicio de inteligencia artificial terminó con el error \\\"<strong>{0}</strong>\\\", puede ver los detalles en los <a href='/Admin/Log/List' target='_blank'>registros</a><p>",
+      "text": "<p style='color:red'>La solicitud al servicio de inteligencia artificial terminó con el error \"<strong>{0}</strong>\", puede ver los detalles en los <a href='/Admin/Log/List' target='_blank'>registros</a><p>"
+    },
+    "backinstocksubscriptions.alreadysubscribed": {
+      "replaces": "Ya estás suscrito para este producto de nuevo en la notificación de existencias",
+      "text": "Ya pidió el aviso de reposición de este producto"
+    },
+    "backinstocksubscriptions.notifyme": {
+      "replaces": "Notificarme",
+      "text": "Avisarme"
+    },
+    "backinstocksubscriptions.notifymewhenavailable": {
+      "replaces": "Notificarme cuando esté disponible",
+      "text": "Avisarme cuando esté disponible"
+    },
+    "backinstocksubscriptions.popuptitle": {
+      "replaces": "Recibe un correo electrónico cuando llega a stock",
+      "text": "Reciba un correo electrónico cuando haya stock"
+    },
+    "backinstocksubscriptions.unsubscribe": {
+      "replaces": "Desuscribirse",
+      "text": "Cancelar aviso"
+    },
+    "blog.comments.seeafterapproving": {
+      "replaces": "El comentario del blog se agrega correctamente. Lo verá después de aprobar por un administrador de la tienda.",
+      "text": "El comentario se ha agregado correctamente. Lo verá cuando lo apruebe un administrador de la tienda."
+    },
+    "blog.comments.successfullyadded": {
+      "replaces": "El comentario del blog se agrega correctamente.",
+      "text": "El comentario se ha agregado correctamente."
+    },
+    "blog.commentslink": {
+      "replaces": "Comentarios ({0: d})",
+      "text": "Comentarios ({0:d})"
+    },
+    "blog.filteredbymonth": {
+      "replaces": "Entradas de blog de ' {0} ' ' {1} '",
+      "text": "Entradas de blog de '{0}' '{1}'"
+    },
+    "blog.rss": {
+      "replaces": "Rss",
+      "text": "RSS"
+    },
+    "blog.taggedwith": {
+      "replaces": "Entradas de blog etiquetadas con ' {0} '",
+      "text": "Entradas de blog etiquetadas con '{0}'"
+    },
+    "catalog.pagesize": {
+      "replaces": "Pantalla",
+      "text": "Mostrar"
+    },
+    "catalog.viewmode.grid": {
+      "replaces": "Rejilla",
+      "text": "Cuadrícula"
+    },
+    "categories.breadcrumb.top": {
+      "replaces": "Casa",
+      "text": "Inicio"
+    },
+    "categories.totalproducts": {
+      "replaces": "{0}",
+      "text": "({0})"
+    },
+    "checkgiftcard.giftcardcouponcode.button": {
+      "replaces": "Cheque tarjeta de regalo",
+      "text": "Consultar tarjeta de regalo"
+    },
+    "checkgiftcardbalance": {
+      "replaces": "Compruebe el saldo de la tarjeta regalo",
+      "text": "Consultar el saldo de la tarjeta de regalo"
+    },
+    "checkout.disabled": {
+      "replaces": "Lo sentimos, el proceso de pago es temporal deshabilitado",
+      "text": "Lo sentimos, la compra está deshabilitada temporalmente"
+    },
+    "checkout.minorderplacementinterval": {
+      "replaces": "Por favor, espere varios segundos antes de realizar un nuevo pedido (ya ha colocado otro pedido hace varios segundos).",
+      "text": "Por favor, espere unos segundos antes de hacer otro pedido (acaba de hacer uno)."
+    },
+    "checkout.minordertotalamount": {
+      "replaces": "Importe total de pedido mínimo es {0}",
+      "text": "El importe total mínimo del pedido es {0}"
+    },
+    "checkout.nextbutton": {
+      "replaces": "Próxima",
+      "text": "Siguiente"
+    },
+    "checkout.pickuppoints.notavailable": {
+      "replaces": "No se pudieron cargar puntos de recogida",
+      "text": "No se pudieron cargar los puntos de retiro"
+    },
+    "checkout.progress.cart": {
+      "replaces": "Carro",
+      "text": "Carrito"
+    },
+    "checkout.progress.complete": {
+      "replaces": "Completa",
+      "text": "Listo"
+    },
+    "checkout.submittingorder": {
+      "replaces": "Envío de información de pedido...",
+      "text": "Enviando el pedido..."
+    },
+    "checkout.termsofservice.iaccept": {
+      "replaces": "Estoy de acuerdo con los términos de servicio y me adhiera incondicionalmente",
+      "text": "Acepto los términos de servicio y me comprometo a cumplirlos"
+    },
+    "checkout.termsofservice.read": {
+      "replaces": "leer",
+      "text": "(leer)"
+    },
+    "checkout.yourorderhasbeensuccessfullyprocessed": {
+      "replaces": "¡ Su pedido ha sido procesado exitosamente!",
+      "text": "¡Recibimos su pedido!"
+    },
+    "common.close": {
+      "replaces": "Cerca",
+      "text": "Cerrar"
+    },
+    "common.fileuploader.browse": {
+      "replaces": "Navegar",
+      "text": "Examinar"
+    },
+    "common.fileuploader.dropfiles": {
+      "replaces": "Colocar archivos aquí para cargar",
+      "text": "Suelte aquí los archivos para subirlos"
+    },
+    "common.ok": {
+      "replaces": "Vale",
+      "text": "Aceptar"
+    },
+    "common.save": {
+      "replaces": "Salvar",
+      "text": "Guardar"
+    },
+    "common.search": {
+      "replaces": "Búsqueda",
+      "text": "Buscar"
+    },
+    "common.view": {
+      "replaces": "Vista",
+      "text": "Ver"
+    },
+    "common.wait": {
+      "replaces": "Esperar...",
+      "text": "Espere..."
+    },
+    "contactus": {
+      "replaces": "Contactenos",
+      "text": "Contáctenos"
+    },
+    "contactus.email": {
+      "replaces": "Tu email",
+      "text": "Su correo electrónico"
+    },
+    "contactus.enquiry": {
+      "replaces": "Investigación",
+      "text": "Consulta"
+    },
+    "contactus.enquiry.required": {
+      "replaces": "Ingrese la investigación",
+      "text": "Ingrese su consulta"
+    },
+    "contactus.fullname": {
+      "replaces": "Te llamas",
+      "text": "Su nombre"
+    },
+    "contactvendor.email": {
+      "replaces": "Tu email",
+      "text": "Su correo electrónico"
+    },
+    "contactvendor.enquiry": {
+      "replaces": "Investigación",
+      "text": "Consulta"
+    },
+    "contactvendor.enquiry.required": {
+      "replaces": "Ingrese la investigación",
+      "text": "Ingrese su consulta"
+    },
+    "contactvendor.fullname": {
+      "replaces": "Te llamas",
+      "text": "Su nombre"
+    },
+    "customer.guest": {
+      "replaces": "Huésped",
+      "text": "Invitado"
+    },
+    "downloadableproducts.fields.downloadlicense": {
+      "replaces": "Licencia de descarga",
+      "text": "Descargar licencia"
+    },
+    "downloadableproducts.fields.order": {
+      "replaces": "Orden",
+      "text": "Pedido N°"
+    },
+    "downloadableproducts.iagree": {
+      "replaces": "De acuerdo",
+      "text": "Acepto"
+    },
+    "downloadableproducts.reachedmaximumnumber": {
+      "replaces": "Ha alcanzado el número máximo de descargas {0}",
+      "text": "Ha alcanzado el número máximo de descargas: {0}"
+    },
+    "enums.nop.core.domain.catalog.productsortingenum.createdon": {
+      "replaces": "Creado en",
+      "text": "Más recientes"
+    },
+    "enums.nop.core.domain.catalog.productsortingenum.nameasc": {
+      "replaces": "Nombre: a a Z",
+      "text": "Nombre: A a Z"
+    },
+    "enums.nop.core.domain.catalog.productsortingenum.namedesc": {
+      "replaces": "Nombre: Z a a",
+      "text": "Nombre: Z a A"
+    },
+    "enums.nop.core.domain.catalog.productsortingenum.priceasc": {
+      "replaces": "Precio: bajo a alto",
+      "text": "Precio: menor a mayor"
+    },
+    "enums.nop.core.domain.catalog.productsortingenum.pricedesc": {
+      "replaces": "Precio: de alta a baja",
+      "text": "Precio: mayor a menor"
+    },
+    "enums.nop.core.domain.orders.orderstatus.complete": {
+      "replaces": "Completa",
+      "text": "Completado"
+    },
+    "enums.nop.core.domain.orders.orderstatus.processing": {
+      "replaces": "Procesamiento",
+      "text": "En proceso"
+    },
+    "enums.nop.core.domain.orders.returnrequeststatus.itemsrefunded": {
+      "replaces": "Artículo (s) reembolsado",
+      "text": "Artículo(s) reembolsado"
+    },
+    "enums.nop.core.domain.orders.returnrequeststatus.itemsrepaired": {
+      "replaces": "Artículo (s) reparado",
+      "text": "Artículo(s) reparado"
+    },
+    "enums.nop.core.domain.payments.paymentstatus.voided": {
+      "replaces": "Anulada",
+      "text": "Anulado"
+    },
+    "enums.nop.plugin.misc.rfq.domains.quotestatus.createdfromrequestquote": {
+      "replaces": "Created from customer request",
+      "text": "Creada desde una solicitud"
+    },
+    "enums.nop.plugin.misc.rfq.domains.quotestatus.createdmanuallybystoreowner": {
+      "replaces": "Created manually by store owner",
+      "text": "Creada por la tienda"
+    },
+    "enums.nop.plugin.misc.rfq.domains.quotestatus.expired": {
+      "replaces": "Quote is expired",
+      "text": "Vencida"
+    },
+    "enums.nop.plugin.misc.rfq.domains.quotestatus.ordercreated": {
+      "replaces": "Order is created",
+      "text": "Pedido creado"
+    },
+    "enums.nop.plugin.misc.rfq.domains.quotestatus.submitted": {
+      "replaces": "Submitted to customer",
+      "text": "Enviada al cliente"
+    },
+    "enums.nop.plugin.misc.rfq.domains.requestquotestatus.canceled": {
+      "replaces": "Canceled",
+      "text": "Cancelada"
+    },
+    "enums.nop.plugin.misc.rfq.domains.requestquotestatus.quoteiscreated": {
+      "replaces": "Quote is created",
+      "text": "Cotización creada"
+    },
+    "enums.nop.plugin.misc.rfq.domains.requestquotestatus.submitted": {
+      "replaces": "Submitted to store owner",
+      "text": "Enviada a la tienda"
+    },
+    "eucookielaw.learnmore": {
+      "replaces": "Aprende más",
+      "text": "Más información"
+    },
+    "footer.followus": {
+      "replaces": "Siguenos",
+      "text": "Síguenos"
+    },
+    "footer.followus.instagram": {
+      "replaces": "Instagrama",
+      "text": "Instagram"
+    },
+    "footer.followus.rss": {
+      "replaces": "Rss",
+      "text": "RSS"
+    },
+    "footer.followus.youtube": {
+      "replaces": "Youtube",
+      "text": "YouTube"
+    },
+    "footer.taxshipping.excltax": {
+      "replaces": "Todos los precios se introducen excluyendo impuestos. Excluyendo < a href = \"{0}\" > Shipping </a>",
+      "text": "Todos los precios son sin impuestos y no incluyen <a href=\"{0}\">el envío</a>"
+    },
+    "footer.taxshipping.incltax": {
+      "replaces": "Todos los precios se introducen incluyendo impuestos. Excluyendo < a href = \"{0}\" > Shipping </a>",
+      "text": "Todos los precios incluyen impuestos y no incluyen <a href=\"{0}\">el envío</a>"
+    },
+    "gdpr.deleterequested": {
+      "replaces": "Solicitado para eliminar la cuenta",
+      "text": "Solicitó eliminar la cuenta"
+    },
+    "gdpr.exported": {
+      "replaces": "Datos personales exportados",
+      "text": "Exportó sus datos personales"
+    },
+    "giftcardattribute.for.virtual": {
+      "replaces": "Para: {0} < {1} >",
+      "text": "Para: {0} <{1}>"
+    },
+    "giftcardattribute.from.physical": {
+      "replaces": "Desde: {0}",
+      "text": "De: {0}"
+    },
+    "giftcardattribute.from.virtual": {
+      "replaces": "De: {0} < {1} >",
+      "text": "De: {0} <{1}>"
+    },
+    "homepage": {
+      "replaces": "Página de inicio",
+      "text": "Inicio"
+    },
+    "literals.nop.core.http.noproutenames.general.checkgiftcardbalance": {
+      "replaces": "Compruebe el saldo de la tarjeta regalo",
+      "text": "Consultar el saldo de la tarjeta de regalo"
+    },
+    "literals.nop.core.http.noproutenames.general.compareproducts": {
+      "replaces": "Compare la lista de productos",
+      "text": "Comparar productos"
+    },
+    "literals.nop.core.http.noproutenames.general.contactus": {
+      "replaces": "Contactenos",
+      "text": "Contáctenos"
+    },
+    "literals.nop.core.http.noproutenames.general.customerorders": {
+      "replaces": "Órdenes",
+      "text": "Pedidos"
+    },
+    "literals.nop.core.http.noproutenames.general.homepage": {
+      "replaces": "Homepage",
+      "text": "Inicio"
+    },
+    "literals.nop.core.http.noproutenames.general.newproducts": {
+      "replaces": "Nuevos productos",
+      "text": "Productos nuevos"
+    },
+    "literals.nop.core.http.noproutenames.general.search": {
+      "replaces": "Búsqueda",
+      "text": "Buscar"
+    },
+    "literals.nop.core.http.noproutenames.general.withdrawalrequestform": {
+      "replaces": "Retirar contrato",
+      "text": "Desistir de la compra"
+    },
+    "media.magnificpopup.counter": {
+      "replaces": "% curr% de% total%",
+      "text": "%curr% de %total%"
+    },
+    "media.magnificpopup.loading": {
+      "replaces": "Carga...",
+      "text": "Cargando..."
+    },
+    "messages.order.paymentmethodadditionalfee": {
+      "replaces": "Método de pago cargo adicional:",
+      "text": "Cargo adicional del método de pago:"
+    },
+    "messages.order.product(s)": {
+      "replaces": "Producto (s)",
+      "text": "Producto(s)"
+    },
+    "messages.order.product(s).license": {
+      "replaces": "Licencia de descarga",
+      "text": "Descargar licencia"
+    },
+    "messages.order.product(s).sku": {
+      "replaces": "CÓDIGO SKU: {0}",
+      "text": "SKU: {0}"
+    },
+    "newsletter.options.unsubscribe": {
+      "replaces": "Desuscribirse",
+      "text": "Cancelar suscripción"
+    },
+    "newsletter.subscribe": {
+      "replaces": "Suscríbase a nuestro newsletter",
+      "text": "Suscríbase a nuestro boletín"
+    },
+    "newsletter.subscribeemailsent": {
+      "replaces": "¡ Gracias por registrarte! Se ha enviado un correo electrónico de verificación. Apreciamos su interés.",
+      "text": "¡Gracias por suscribirse! Le enviamos un correo electrónico de verificación."
+    },
+    "order.notes": {
+      "replaces": "Nota (s)",
+      "text": "Nota(s)"
+    },
+    "order.order#": {
+      "replaces": "Orden",
+      "text": "Pedido N°"
+    },
+    "order.paymentmethodadditionalfee": {
+      "replaces": "Método de pago cargo adicional",
+      "text": "Cargo adicional del método de pago"
+    },
+    "order.product(s)": {
+      "replaces": "Producto (s)",
+      "text": "Producto(s)"
+    },
+    "order.product(s).sku": {
+      "replaces": "Sku",
+      "text": "SKU"
+    },
+    "order.rental.formatteddate": {
+      "replaces": "Fecha de Inicio: {0}. fecha de finalización: {1}.",
+      "text": "Fecha de inicio: {0}. Fecha de término: {1}."
+    },
+    "order.reorder": {
+      "replaces": "Reordenar",
+      "text": "Volver a pedir"
+    },
+    "order.retrypayment": {
+      "replaces": "Reintento de pago",
+      "text": "Reintentar pago"
+    },
+    "order.returnitems": {
+      "replaces": "Devolver artículo (s)",
+      "text": "Devolver artículo(s)"
+    },
+    "order.shipments.id": {
+      "replaces": "Envío",
+      "text": "Envío N°"
+    },
+    "order.shipments.information": {
+      "replaces": "Envío # {0}",
+      "text": "Envío #{0}"
+    },
+    "order.shipments.order#": {
+      "replaces": "Orden",
+      "text": "Pedido N°"
+    },
+    "order.shipments.product(s).sku": {
+      "replaces": "Sku",
+      "text": "SKU"
+    },
+    "order.shipments.readyforpickupdate": {
+      "replaces": "Fecha lista para la recogida",
+      "text": "Listo para retiro"
+    },
+    "order.taxshipping.excltax": {
+      "replaces": "Todos los precios se introducen excluyendo impuestos. Excluyendo < a href = \"{0}\" > Shipping </a>",
+      "text": "Todos los precios son sin impuestos y no incluyen <a href=\"{0}\">el envío</a>"
+    },
+    "order.taxshipping.incltax": {
+      "replaces": "Todos los precios se introducen incluyendo impuestos. Excluyendo < a href = \"{0}\" > Shipping </a>",
+      "text": "Todos los precios incluyen impuestos y no incluyen <a href=\"{0}\">el envío</a>"
+    },
+    "order.withdrawitems": {
+      "replaces": "Retirar contrato",
+      "text": "Desistir de la compra"
+    },
+    "pager.firstpagetitle": {
+      "replaces": "Primera pagina",
+      "text": "Primera página"
+    },
+    "pager.lastpagetitle": {
+      "replaces": "Ultima pagina",
+      "text": "Última página"
+    },
+    "pager.next": {
+      "replaces": "Próxima",
+      "text": "Siguiente"
+    },
+    "pagetitle.backinstocksubscriptions": {
+      "replaces": "Volver a las suscripciones en stock",
+      "text": "Avisos de reposición"
+    },
+    "pagetitle.checkgiftcardbalance": {
+      "replaces": "Compruebe el saldo de la tarjeta regalo",
+      "text": "Consultar el saldo de la tarjeta de regalo"
+    },
+    "pagetitle.compareproducts": {
+      "replaces": "Compare productos",
+      "text": "Comparar productos"
+    },
+    "pagetitle.contactus": {
+      "replaces": "Contactenos",
+      "text": "Contáctenos"
+    },
+    "pagetitle.contactvendor": {
+      "replaces": "Proveedor de contactos-{0}",
+      "text": "Contactar al proveedor - {0}"
+    },
+    "pagetitle.customerproductreviews": {
+      "replaces": "Mis valoraciones de productos",
+      "text": "Mis opiniones de productos"
+    },
+    "pagetitle.newproducts": {
+      "replaces": "Nuevos productos",
+      "text": "Productos nuevos"
+    },
+    "pagetitle.productemailafriend": {
+      "replaces": "Enviar un correo electrónico A un amigo",
+      "text": "Enviar por correo a un amigo"
+    },
+    "pagetitle.productreviews": {
+      "replaces": "Reseñas de productos",
+      "text": "Opiniones de productos"
+    },
+    "pagetitle.productsbytag": {
+      "replaces": "Productos etiquetados con ' {0} '",
+      "text": "Productos etiquetados con '{0}'"
+    },
+    "pagetitle.returnitems": {
+      "replaces": "Devolver artículo (s)",
+      "text": "Devolver artículo(s)"
+    },
+    "pagetitle.returnitems.withdrawal": {
+      "replaces": "Retirar un contrato",
+      "text": "Desistir de la compra"
+    },
+    "pagetitle.returnrequests.withdrawalform": {
+      "replaces": "Retirar un contrato",
+      "text": "Desistir de la compra"
+    },
+    "pagetitle.search": {
+      "replaces": "Búsqueda",
+      "text": "Buscar"
+    },
+    "pagetitle.vendorreviews": {
+      "replaces": "Reseñas de los productos del proveedor",
+      "text": "Opiniones de los productos del proveedor"
+    },
+    "pagetitle.wishlistemailafriend": {
+      "replaces": "Lista de deseos de correo electrónico a un amigo",
+      "text": "Enviar la lista de deseos a un amigo"
+    },
+    "pdf.address2": {
+      "replaces": "Dirección2",
+      "text": "Dirección 2"
+    },
+    "pdf.order": {
+      "replaces": "Orden # {0}",
+      "text": "Pedido N° {0}"
+    },
+    "pdf.product.sku": {
+      "replaces": "Sku",
+      "text": "SKU"
+    },
+    "pdf.shipment": {
+      "replaces": "Envío # {0}",
+      "text": "Envío #{0}"
+    },
+    "pdfinvoice.filename": {
+      "replaces": "orden",
+      "text": "pedido"
+    },
+    "plugins.misc.forums": {
+      "replaces": "Forums",
+      "text": "Foros"
+    },
+    "plugins.misc.forums.account.forum": {
+      "replaces": "Forum",
+      "text": "Foro"
+    },
+    "plugins.misc.forums.account.forumsubscriptions": {
+      "replaces": "Forum subscriptions",
+      "text": "Suscripciones a foros"
+    },
+    "plugins.misc.forums.account.forumsubscriptions.deleteselected": {
+      "replaces": "Delete Selected",
+      "text": "Eliminar seleccionadas"
+    },
+    "plugins.misc.forums.account.forumsubscriptions.description": {
+      "replaces": "You will receive an email when a new forum topic/post is created.",
+      "text": "Recibirá un correo electrónico por cada tema o mensaje nuevo."
+    },
+    "plugins.misc.forums.account.forumsubscriptions.infocolumn": {
+      "replaces": "Forum/Topic",
+      "text": "Foro/Tema"
+    },
+    "plugins.misc.forums.account.forumsubscriptions.nosubscriptions": {
+      "replaces": "You are not currently subscribed to any forums",
+      "text": "No está suscrito a ningún foro"
+    },
+    "plugins.misc.forums.account.forumsubscriptions.pagetitle": {
+      "replaces": "Forum Subscriptions",
+      "text": "Suscripciones a foros"
+    },
+    "plugins.misc.forums.account.signature": {
+      "replaces": "Signature",
+      "text": "Firma"
+    },
+    "plugins.misc.forums.account.signature.saved": {
+      "replaces": "The signature updated successfully.",
+      "text": "La firma se ha actualizado correctamente."
+    },
+    "plugins.misc.forums.activediscussions": {
+      "replaces": "Active discussions",
+      "text": "Discusiones activas"
+    },
+    "plugins.misc.forums.activediscussions.viewall": {
+      "replaces": "View all",
+      "text": "Ver todas"
+    },
+    "plugins.misc.forums.activediscussionsfeeddescription": {
+      "replaces": "Topics with active discussions.",
+      "text": "Temas con discusiones activas."
+    },
+    "plugins.misc.forums.activediscussionsfeedtitle": {
+      "replaces": "{0} - Active Discussions",
+      "text": "{0} - Discusiones activas"
+    },
+    "plugins.misc.forums.activediscussionsrsslinktitle": {
+      "replaces": "Click here to be informed automatically of active discussion topics",
+      "text": "Haga clic aquí para recibir automáticamente las discusiones activas"
+    },
+    "plugins.misc.forums.advancedsearch": {
+      "replaces": "Advanced search",
+      "text": "Búsqueda avanzada"
+    },
+    "plugins.misc.forums.announcement": {
+      "replaces": "Announcement",
+      "text": "Anuncio"
+    },
+    "plugins.misc.forums.author": {
+      "replaces": "Author",
+      "text": "Autor"
+    },
+    "plugins.misc.forums.breadcrumb.forumgrouptitle": {
+      "replaces": "Forum Group",
+      "text": "Grupo de foros"
+    },
+    "plugins.misc.forums.breadcrumb.forumhometitle": {
+      "replaces": "Forum Home Page",
+      "text": "Inicio de los foros"
+    },
+    "plugins.misc.forums.breadcrumb.forumtitle": {
+      "replaces": "Forum",
+      "text": "Foro"
+    },
+    "plugins.misc.forums.breadcrumb.hometitle": {
+      "replaces": "Home Page",
+      "text": "Inicio"
+    },
+    "plugins.misc.forums.breadcrumb.topictitle": {
+      "replaces": "Topic",
+      "text": "Tema"
+    },
+    "plugins.misc.forums.by": {
+      "replaces": "By",
+      "text": "Por"
+    },
+    "plugins.misc.forums.cancel": {
+      "replaces": "Cancel",
+      "text": "Cancelar"
+    },
+    "plugins.misc.forums.deletepost": {
+      "replaces": "Delete Post",
+      "text": "Eliminar mensaje"
+    },
+    "plugins.misc.forums.deletetopic": {
+      "replaces": "Delete Topic",
+      "text": "Eliminar tema"
+    },
+    "plugins.misc.forums.editpost": {
+      "replaces": "Edit Post",
+      "text": "Editar mensaje"
+    },
+    "plugins.misc.forums.edittopic": {
+      "replaces": "Edit Topic",
+      "text": "Editar tema"
+    },
+    "plugins.misc.forums.forum": {
+      "replaces": "Forum",
+      "text": "Foro"
+    },
+    "plugins.misc.forums.forumfeeddescription": {
+      "replaces": "Forum's topics with newest posts.",
+      "text": "Temas del foro con los mensajes más recientes."
+    },
+    "plugins.misc.forums.forumfeedtitle": {
+      "replaces": "{0} - Forum: {1}",
+      "text": "{0} - Foro: {1}"
+    },
+    "plugins.misc.forums.forumname": {
+      "replaces": "Forum Name",
+      "text": "Nombre del foro"
+    },
+    "plugins.misc.forums.forumrsslinktitle": {
+      "replaces": "Click here to be informed automatically of new posts and topics in the forum",
+      "text": "Haga clic aquí para recibir automáticamente los mensajes y temas nuevos del foro"
+    },
+    "plugins.misc.forums.forums": {
+      "replaces": "Forums",
+      "text": "Foros"
+    },
+    "plugins.misc.forums.home": {
+      "replaces": "Home",
+      "text": "Inicio"
+    },
+    "plugins.misc.forums.in": {
+      "replaces": "In",
+      "text": "En"
+    },
+    "plugins.misc.forums.joined": {
+      "replaces": "Joined",
+      "text": "Registrado"
+    },
+    "plugins.misc.forums.latestpost": {
+      "replaces": "Latest Post",
+      "text": "Último mensaje"
+    },
+    "plugins.misc.forums.location": {
+      "replaces": "Location",
+      "text": "Ubicación"
+    },
+    "plugins.misc.forums.markdowneditor.tabpreview": {
+      "replaces": "Preview",
+      "text": "Vista previa"
+    },
+    "plugins.misc.forums.markdowneditor.tabwrite": {
+      "replaces": "Write",
+      "text": "Escribir"
+    },
+    "plugins.misc.forums.moderator": {
+      "replaces": "Moderator",
+      "text": "Moderador"
+    },
+    "plugins.misc.forums.movetopic": {
+      "replaces": "Move Topic",
+      "text": "Mover tema"
+    },
+    "plugins.misc.forums.newpost": {
+      "replaces": "New Post",
+      "text": "Nuevo mensaje"
+    },
+    "plugins.misc.forums.newtopic": {
+      "replaces": "New Topic",
+      "text": "Nuevo tema"
+    },
+    "plugins.misc.forums.noposts": {
+      "replaces": "No Posts",
+      "text": "No hay mensajes"
+    },
+    "plugins.misc.forums.notifywhensomeonepostsinthistopic": {
+      "replaces": "Notify me via email when someone posts in this topic",
+      "text": "Avisarme por correo cuando alguien responda en este tema"
+    },
+    "plugins.misc.forums.pagetitle.activediscussions": {
+      "replaces": "Active discussions",
+      "text": "Discusiones activas"
+    },
+    "plugins.misc.forums.pagetitle.default": {
+      "replaces": "Forums",
+      "text": "Foros"
+    },
+    "plugins.misc.forums.pagetitle.movetopic": {
+      "replaces": "Move Topic",
+      "text": "Mover tema"
+    },
+    "plugins.misc.forums.pagetitle.postedit": {
+      "replaces": "Edit Post",
+      "text": "Editar mensaje"
+    },
+    "plugins.misc.forums.pagetitle.postnew": {
+      "replaces": "New Post",
+      "text": "Nuevo mensaje"
+    },
+    "plugins.misc.forums.pagetitle.search": {
+      "replaces": "Search Forums",
+      "text": "Buscar en los foros"
+    },
+    "plugins.misc.forums.pagetitle.topicedit": {
+      "replaces": "Edit Topic",
+      "text": "Editar tema"
+    },
+    "plugins.misc.forums.pagetitle.topicnew": {
+      "replaces": "New Topic",
+      "text": "Nuevo tema"
+    },
+    "plugins.misc.forums.post.isnotuseful": {
+      "replaces": "This post/answer is not useful",
+      "text": "Este mensaje no es útil"
+    },
+    "plugins.misc.forums.post.isuseful": {
+      "replaces": "This post/answer is useful",
+      "text": "Este mensaje es útil"
+    },
+    "plugins.misc.forums.post.text": {
+      "replaces": "Post",
+      "text": "Mensaje"
+    },
+    "plugins.misc.forums.posted": {
+      "replaces": "Posted",
+      "text": "Publicado"
+    },
+    "plugins.misc.forums.postlinktitle": {
+      "replaces": "Link to this post",
+      "text": "Enlace a este mensaje"
+    },
+    "plugins.misc.forums.posts": {
+      "replaces": "Posts",
+      "text": "Mensajes"
+    },
+    "plugins.misc.forums.priority": {
+      "replaces": "Priority",
+      "text": "Prioridad"
+    },
+    "plugins.misc.forums.privatemessages.pm": {
+      "replaces": "PM",
+      "text": "Mensaje privado"
+    },
+    "plugins.misc.forums.profile.latestposts": {
+      "replaces": "Latest Posts",
+      "text": "Últimos mensajes"
+    },
+    "plugins.misc.forums.profile.latestposts.noposts": {
+      "replaces": "No posts found",
+      "text": "No hay mensajes"
+    },
+    "plugins.misc.forums.profile.posts": {
+      "replaces": "Forum posts",
+      "text": "Mensajes en los foros"
+    },
+    "plugins.misc.forums.profile.posts.by": {
+      "replaces": "Posts by {0}",
+      "text": "Mensajes de {0}"
+    },
+    "plugins.misc.forums.quotepost": {
+      "replaces": "Quote",
+      "text": "Citar"
+    },
+    "plugins.misc.forums.replies": {
+      "replaces": "Replies",
+      "text": "Respuestas"
+    },
+    "plugins.misc.forums.reply": {
+      "replaces": "Reply",
+      "text": "Responder"
+    },
+    "plugins.misc.forums.search": {
+      "replaces": "Search Forums",
+      "text": "Buscar en los foros"
+    },
+    "plugins.misc.forums.search.advancedsearch": {
+      "replaces": "Advanced search",
+      "text": "Búsqueda avanzada"
+    },
+    "plugins.misc.forums.search.limitresultstoprevious": {
+      "replaces": "Limit results to previous:",
+      "text": "Limitar los resultados a:"
+    },
+    "plugins.misc.forums.search.limitresultstoprevious.1day": {
+      "replaces": "1 day",
+      "text": "1 día"
+    },
+    "plugins.misc.forums.search.limitresultstoprevious.1month": {
+      "replaces": "1 month",
+      "text": "1 mes"
+    },
+    "plugins.misc.forums.search.limitresultstoprevious.1year": {
+      "replaces": "1 year",
+      "text": "1 año"
+    },
+    "plugins.misc.forums.search.limitresultstoprevious.2weeks": {
+      "replaces": "2 weeks",
+      "text": "2 semanas"
+    },
+    "plugins.misc.forums.search.limitresultstoprevious.3months": {
+      "replaces": "3 months",
+      "text": "3 meses"
+    },
+    "plugins.misc.forums.search.limitresultstoprevious.6months": {
+      "replaces": "6 months",
+      "text": "6 meses"
+    },
+    "plugins.misc.forums.search.limitresultstoprevious.7days": {
+      "replaces": "7 days",
+      "text": "7 días"
+    },
+    "plugins.misc.forums.search.limitresultstoprevious.allresults": {
+      "replaces": "All results",
+      "text": "Todos los resultados"
+    },
+    "plugins.misc.forums.search.searchinforum": {
+      "replaces": "Search in forum:",
+      "text": "Buscar en el foro:"
+    },
+    "plugins.misc.forums.search.searchinforum.all": {
+      "replaces": "All forums",
+      "text": "Todos los foros"
+    },
+    "plugins.misc.forums.search.searchkeyword": {
+      "replaces": "Search keyword:",
+      "text": "Palabra clave:"
+    },
+    "plugins.misc.forums.search.searchwithin": {
+      "replaces": "Search within:",
+      "text": "Buscar en:"
+    },
+    "plugins.misc.forums.search.searchwithin.all": {
+      "replaces": "Topic titles and post text",
+      "text": "Títulos y texto de los mensajes"
+    },
+    "plugins.misc.forums.search.searchwithin.posttextonly": {
+      "replaces": "Post text only",
+      "text": "Solo el texto de los mensajes"
+    },
+    "plugins.misc.forums.search.searchwithin.topictitlesonly": {
+      "replaces": "Topic titles only",
+      "text": "Solo los títulos de los temas"
+    },
+    "plugins.misc.forums.searchbutton": {
+      "replaces": "Search",
+      "text": "Buscar"
+    },
+    "plugins.misc.forums.searchforumstooltip": {
+      "replaces": "Search forums",
+      "text": "Buscar en los foros"
+    },
+    "plugins.misc.forums.searchnoresultstext": {
+      "replaces": "No posts were found that matched your criteria.",
+      "text": "No se encontraron mensajes que coincidan con sus criterios."
+    },
+    "plugins.misc.forums.searchtermminimumlengthisncharacters": {
+      "replaces": "Search term minimum length is {0} characters",
+      "text": "La búsqueda debe tener al menos {0} caracteres"
+    },
+    "plugins.misc.forums.selecttheforumtomovetopic": {
+      "replaces": "Select the forum you want to move the post to",
+      "text": "Seleccione el foro al que desea mover el tema"
+    },
+    "plugins.misc.forums.status": {
+      "replaces": "Status",
+      "text": "Estado"
+    },
+    "plugins.misc.forums.sticky": {
+      "replaces": "Sticky",
+      "text": "Fijo"
+    },
+    "plugins.misc.forums.submit": {
+      "replaces": "Submit",
+      "text": "Enviar"
+    },
+    "plugins.misc.forums.textcannotbeempty": {
+      "replaces": "Text cannot be empty",
+      "text": "El texto no puede estar vacío"
+    },
+    "plugins.misc.forums.topics": {
+      "replaces": "Topics",
+      "text": "Temas"
+    },
+    "plugins.misc.forums.topics.gotopostpager": {
+      "replaces": "[Go to page: {0}]",
+      "text": "[Ir a la página: {0}]"
+    },
+    "plugins.misc.forums.topicsubjectcannotbeempty": {
+      "replaces": "Topic subject can not be empty",
+      "text": "El título no puede estar vacío"
+    },
+    "plugins.misc.forums.topictitle": {
+      "replaces": "Topic Title",
+      "text": "Título del tema"
+    },
+    "plugins.misc.forums.totalposts": {
+      "replaces": "Total Posts",
+      "text": "Total de mensajes"
+    },
+    "plugins.misc.forums.unwatchforum": {
+      "replaces": "Unwatch Forum",
+      "text": "Dejar de seguir el foro"
+    },
+    "plugins.misc.forums.unwatchtopic": {
+      "replaces": "Unwatch Topic",
+      "text": "Dejar de seguir el tema"
+    },
+    "plugins.misc.forums.views": {
+      "replaces": "Views",
+      "text": "Visitas"
+    },
+    "plugins.misc.forums.votes": {
+      "replaces": "Votes",
+      "text": "Votos"
+    },
+    "plugins.misc.forums.votes.alreadyvoted": {
+      "replaces": "You already voted for this post",
+      "text": "Ya votó por este mensaje"
+    },
+    "plugins.misc.forums.votes.login": {
+      "replaces": "You need to log in to vote for post",
+      "text": "Debe iniciar sesión para votar"
+    },
+    "plugins.misc.forums.votes.maxvotesreached": {
+      "replaces": "A maximum of {0} votes can be cast per user per day",
+      "text": "Puede votar {0} veces al día como máximo"
+    },
+    "plugins.misc.forums.votes.ownpost": {
+      "replaces": "You cannot vote for your own post",
+      "text": "No puede votar por su propio mensaje"
+    },
+    "plugins.misc.forums.watchforum": {
+      "replaces": "Watch Forum",
+      "text": "Seguir el foro"
+    },
+    "plugins.misc.forums.watchtopic": {
+      "replaces": "Watch Topic",
+      "text": "Seguir el tema"
+    },
+    "plugins.misc.forums.welcomemessage": {
+      "replaces": "<p>Put your welcome message here. You can edit this in the admin site.</p>",
+      "text": "<p>Bienvenido a los foros.</p>"
+    },
+    "plugins.misc.news.comments": {
+      "replaces": "News comments",
+      "text": "Comentarios"
+    },
+    "plugins.misc.news.comments.commenttext": {
+      "replaces": "Comment",
+      "text": "Comentario"
+    },
+    "plugins.misc.news.comments.commenttext.required": {
+      "replaces": "Enter comment text",
+      "text": "Ingrese el comentario"
+    },
+    "plugins.misc.news.comments.commenttitle": {
+      "replaces": "Title",
+      "text": "Título"
+    },
+    "plugins.misc.news.comments.commenttitle.maxlengthvalidation": {
+      "replaces": "Max length of comment title is {0} chars",
+      "text": "El título puede tener {0} caracteres como máximo"
+    },
+    "plugins.misc.news.comments.commenttitle.required": {
+      "replaces": "Enter comment title",
+      "text": "Ingrese el título"
+    },
+    "plugins.misc.news.comments.createdon": {
+      "replaces": "Created on",
+      "text": "Creado el"
+    },
+    "plugins.misc.news.comments.leaveyourcomment": {
+      "replaces": "Leave your comment",
+      "text": "Deje su comentario"
+    },
+    "plugins.misc.news.comments.onlyregisteredusersleavecomments": {
+      "replaces": "Only registered users can leave comments.",
+      "text": "Solo los usuarios registrados pueden dejar comentarios."
+    },
+    "plugins.misc.news.comments.seeafterapproving": {
+      "replaces": "News comment is successfully added. You will see it after approving by a store administrator.",
+      "text": "El comentario se ha agregado correctamente. Lo verá cuando lo apruebe un administrador de la tienda."
+    },
+    "plugins.misc.news.comments.submitbutton": {
+      "replaces": "New comment",
+      "text": "Comentar"
+    },
+    "plugins.misc.news.comments.successfullyadded": {
+      "replaces": "News comment is successfully added.",
+      "text": "El comentario se ha agregado correctamente."
+    },
+    "plugins.misc.news.moreinfo": {
+      "replaces": "details",
+      "text": "detalles"
+    },
+    "plugins.misc.news.newsarchive": {
+      "replaces": "News archive",
+      "text": "Archivo de noticias"
+    },
+    "plugins.misc.news.newsitems": {
+      "replaces": "News items",
+      "text": "Noticias"
+    },
+    "plugins.misc.news.pagetitle.newsarchive": {
+      "replaces": "News Archive",
+      "text": "Archivo de noticias"
+    },
+    "plugins.misc.news.sitemap.news": {
+      "replaces": "News",
+      "text": "Noticias"
+    },
+    "plugins.misc.news.title": {
+      "replaces": "News",
+      "text": "Noticias"
+    },
+    "plugins.misc.news.viewall": {
+      "replaces": "View News Archive",
+      "text": "Ver todas las noticias"
+    },
+    "plugins.misc.polls": {
+      "replaces": "Polls",
+      "text": "Encuestas"
+    },
+    "plugins.misc.polls.onlyregisteredusersvote": {
+      "replaces": "Only registered users can vote.",
+      "text": "Solo los usuarios registrados pueden votar."
+    },
+    "plugins.misc.polls.selectanswer": {
+      "replaces": "Please select an answer",
+      "text": "Por favor, seleccione una respuesta"
+    },
+    "plugins.misc.polls.title": {
+      "replaces": "Community poll",
+      "text": "Encuesta"
+    },
+    "plugins.misc.polls.totalvotes": {
+      "replaces": "{0} vote(s)...",
+      "text": "{0} voto(s)"
+    },
+    "plugins.misc.polls.vote": {
+      "replaces": "Vote",
+      "text": "Votar"
+    },
+    "plugins.misc.polls.votesresultline": {
+      "replaces": "{0} ({1} vote(s) - {2}%)",
+      "text": "{0} ({1} voto(s) - {2}%)"
+    },
+    "plugins.misc.rfq.addnewproduct": {
+      "replaces": "Add new product",
+      "text": "Agregar producto"
+    },
+    "plugins.misc.rfq.adminquote.quotecreatedbyrequest": {
+      "replaces": "Quote created from the request by {0}",
+      "text": "Cotización creada desde la solicitud por {0}"
+    },
+    "plugins.misc.rfq.adminquote.quotecreatedmanuallybystoreowner": {
+      "replaces": "Quote created manually by {0}",
+      "text": "Cotización creada manualmente por {0}"
+    },
+    "plugins.misc.rfq.adminquote.quotestatus": {
+      "replaces": "Quote status",
+      "text": "Estado de la cotización"
+    },
+    "plugins.misc.rfq.adminquote.requestedqty": {
+      "replaces": "Requested qty",
+      "text": "Cantidad solicitada"
+    },
+    "plugins.misc.rfq.adminquote.requestedunitprice": {
+      "replaces": "Requested unit price",
+      "text": "Precio unitario solicitado"
+    },
+    "plugins.misc.rfq.adminrequests.requestquotestatus": {
+      "replaces": "Request status",
+      "text": "Estado de la solicitud"
+    },
+    "plugins.misc.rfq.backtoshoppingcart": {
+      "replaces": "Back to shopping cart",
+      "text": "Volver al carrito"
+    },
+    "plugins.misc.rfq.clearrequest": {
+      "replaces": "Exit quote mode",
+      "text": "Salir de la cotización"
+    },
+    "plugins.misc.rfq.createdonfrom": {
+      "replaces": "Created from",
+      "text": "Creada desde"
+    },
+    "plugins.misc.rfq.createdonto": {
+      "replaces": "Created to",
+      "text": "Creada hasta"
+    },
+    "plugins.misc.rfq.createnew": {
+      "replaces": "Add new",
+      "text": "Agregar"
+    },
+    "plugins.misc.rfq.createorder": {
+      "replaces": "Create the order",
+      "text": "Crear el pedido"
+    },
+    "plugins.misc.rfq.createpdf": {
+      "replaces": "Get a PDF quote",
+      "text": "Cotización en PDF"
+    },
+    "plugins.misc.rfq.createquote": {
+      "replaces": "Create the quote",
+      "text": "Crear la cotización"
+    },
+    "plugins.misc.rfq.createrequest": {
+      "replaces": "Request a quote",
+      "text": "Solicitar cotización"
+    },
+    "plugins.misc.rfq.customernotechanged": {
+      "replaces": "Customer changed the notes",
+      "text": "El cliente cambió las notas"
+    },
+    "plugins.misc.rfq.customerquote.info": {
+      "replaces": "Quote info",
+      "text": "Datos de la cotización"
+    },
+    "plugins.misc.rfq.customerrequest.info": {
+      "replaces": "Request info",
+      "text": "Datos de la solicitud"
+    },
+    "plugins.misc.rfq.customerrequest.requestedqty": {
+      "replaces": "Requested qty",
+      "text": "Cantidad solicitada"
+    },
+    "plugins.misc.rfq.customerrequest.requestedqty.mustgreaterthanzero": {
+      "replaces": "Requested qty of \"{0}\" product must be greater than zero.",
+      "text": "La cantidad solicitada de \"{0}\" debe ser mayor que cero."
+    },
+    "plugins.misc.rfq.customerrequest.requestedunitprice": {
+      "replaces": "Requested unit price",
+      "text": "Precio unitario solicitado"
+    },
+    "plugins.misc.rfq.customerrequest.requestedunitprice.mustbeequalorgreaterthanzero": {
+      "replaces": "Requested unit price of \"{0}\" product be equal or greater than zero.",
+      "text": "El precio unitario solicitado de \"{0}\" debe ser cero o mayor."
+    },
+    "plugins.misc.rfq.customerrequests.noquotes": {
+      "replaces": "You don't have any quotes yet.",
+      "text": "Aún no tiene cotizaciones."
+    },
+    "plugins.misc.rfq.customerrequests.norequests": {
+      "replaces": "You don't have any requests for quote.",
+      "text": "No tiene solicitudes de cotización."
+    },
+    "plugins.misc.rfq.deleteselected": {
+      "replaces": "Delete selected",
+      "text": "Eliminar seleccionadas"
+    },
+    "plugins.misc.rfq.fields.adminnotes": {
+      "replaces": "Admin notes",
+      "text": "Notas del administrador"
+    },
+    "plugins.misc.rfq.fields.customeremail": {
+      "replaces": "Customer email",
+      "text": "Correo del cliente"
+    },
+    "plugins.misc.rfq.fields.customernotes": {
+      "replaces": "Customer notes",
+      "text": "Notas del cliente"
+    },
+    "plugins.misc.rfq.fields.order": {
+      "replaces": "Order",
+      "text": "Pedido"
+    },
+    "plugins.misc.rfq.fields.quote.createdon": {
+      "replaces": "Created on",
+      "text": "Creada el"
+    },
+    "plugins.misc.rfq.fields.quote.customerinfo": {
+      "replaces": "Customer",
+      "text": "Cliente"
+    },
+    "plugins.misc.rfq.fields.quote.expirationdate": {
+      "replaces": "Expiration date",
+      "text": "Fecha de vencimiento"
+    },
+    "plugins.misc.rfq.fields.quote.status": {
+      "replaces": "Status",
+      "text": "Estado"
+    },
+    "plugins.misc.rfq.fields.requestquote.createdon": {
+      "replaces": "Created on",
+      "text": "Creada el"
+    },
+    "plugins.misc.rfq.fields.requestquote.status": {
+      "replaces": "Status",
+      "text": "Estado"
+    },
+    "plugins.misc.rfq.image": {
+      "replaces": "Image",
+      "text": "Imagen"
+    },
+    "plugins.misc.rfq.newrequestquote": {
+      "replaces": "Create a new request a quote",
+      "text": "Nueva solicitud de cotización"
+    },
+    "plugins.misc.rfq.offeredqty": {
+      "replaces": "Offered qty",
+      "text": "Cantidad ofrecida"
+    },
+    "plugins.misc.rfq.offeredunitprice": {
+      "replaces": "Offered unit price",
+      "text": "Precio unitario ofrecido"
+    },
+    "plugins.misc.rfq.originalproductprice": {
+      "replaces": "Original unit price",
+      "text": "Precio unitario original"
+    },
+    "plugins.misc.rfq.pdffilename": {
+      "replaces": "quote_{0}",
+      "text": "cotizacion_{0}"
+    },
+    "plugins.misc.rfq.product": {
+      "replaces": "Product",
+      "text": "Producto"
+    },
+    "plugins.misc.rfq.product(s)": {
+      "replaces": "Product(s)",
+      "text": "Producto(s)"
+    },
+    "plugins.misc.rfq.productdeleted": {
+      "replaces": "The product has been deleted",
+      "text": "El producto ha sido eliminado"
+    },
+    "plugins.misc.rfq.products": {
+      "replaces": "Product(s)",
+      "text": "Producto(s)"
+    },
+    "plugins.misc.rfq.quantitychanged": {
+      "replaces": "Quantity changed from {0} to {1} by {2}",
+      "text": "{2} cambió la cantidad de {0} a {1}"
+    },
+    "plugins.misc.rfq.quoteexpired": {
+      "replaces": "Status changed to expired",
+      "text": "La cotización venció"
+    },
+    "plugins.misc.rfq.quoteitemadded": {
+      "replaces": "Item id #{0} is added by {1}",
+      "text": "{1} agregó el artículo #{0}"
+    },
+    "plugins.misc.rfq.quoteitemdeleted": {
+      "replaces": "Item id #{0} is deleted by {1}",
+      "text": "{1} eliminó el artículo #{0}"
+    },
+    "plugins.misc.rfq.quotenumber": {
+      "replaces": "Quote #{0}",
+      "text": "Cotización #{0}"
+    },
+    "plugins.misc.rfq.quotes": {
+      "replaces": "Quotes",
+      "text": "Cotizaciones"
+    },
+    "plugins.misc.rfq.quotestatuschanged": {
+      "replaces": "Status changed from {0} to {1} by {2}",
+      "text": "{2} cambió el estado de {0} a {1}"
+    },
+    "plugins.misc.rfq.requestcreated": {
+      "replaces": "Request created by {0}",
+      "text": "Solicitud creada por {0}"
+    },
+    "plugins.misc.rfq.requestitemcreated": {
+      "replaces": "Request item created by {0}",
+      "text": "Artículo de la solicitud creado por {0}"
+    },
+    "plugins.misc.rfq.requestquoteitem.fields.customernotes": {
+      "replaces": "Customer notes",
+      "text": "Notas del cliente"
+    },
+    "plugins.misc.rfq.requestquoteitemdeleted": {
+      "replaces": "Item id #{0} is deleted by {1}",
+      "text": "{1} eliminó el artículo #{0}"
+    },
+    "plugins.misc.rfq.requestquotenumber": {
+      "replaces": "Request a quote #{0}",
+      "text": "Solicitud de cotización #{0}"
+    },
+    "plugins.misc.rfq.requestquotestatuschanged": {
+      "replaces": "Status changed from {0} to {1} by {2}",
+      "text": "{2} cambió el estado de {0} a {1}"
+    },
+    "plugins.misc.rfq.requestsquote": {
+      "replaces": "Requests for quote",
+      "text": "Solicitudes de cotización"
+    },
+    "plugins.misc.rfq.sendquote": {
+      "replaces": "Send quote",
+      "text": "Enviar cotización"
+    },
+    "plugins.misc.rfq.sendrequest": {
+      "replaces": "Send request",
+      "text": "Enviar solicitud"
+    },
+    "plugins.misc.rfq.unitpricechanged": {
+      "replaces": "Unit price changed from {0} to {1} by {2}",
+      "text": "{2} cambió el precio unitario de {0} a {1}"
+    },
+    "privatemessages.inbox": {
+      "replaces": "Bandeja",
+      "text": "Bandeja de entrada"
+    },
+    "privatemessages.inbox.markasunread": {
+      "replaces": "Marca seleccionada como no leída",
+      "text": "Marcar como no leídos"
+    },
+    "privatemessages.view.replybutton": {
+      "replaces": "Respuesta",
+      "text": "Responder"
+    },
+    "privatemessages.youhaveunreadpm": {
+      "replaces": "Tiene {0} mensaje (s) no leídos en su bandeja de entrada",
+      "text": "Tiene {0} mensaje(s) no leídos en su bandeja de entrada"
+    },
+    "productattributes.quantity": {
+      "replaces": " -cantidad {0}",
+      "text": " - cantidad {0}"
+    },
+    "products.availability.backordering": {
+      "replaces": "Fuera de stock-en pedido pendiente y se enviará una vez en stock.",
+      "text": "Sin stock: se puede pedir y se despachará cuando haya stock."
+    },
+    "products.availability.backorderingwithdate": {
+      "replaces": "Fuera de stock-en el pedido pendiente y se enviará una vez en stock ({0}).",
+      "text": "Sin stock: se puede pedir y se despachará cuando haya stock ({0})."
+    },
+    "products.breadcrumb.top": {
+      "replaces": "Casa",
+      "text": "Inicio"
+    },
+    "products.callforprice": {
+      "replaces": "Convocatoria de precios",
+      "text": "Consultar precio"
+    },
+    "products.compare.list": {
+      "replaces": "Compare la lista de productos",
+      "text": "Comparar productos"
+    },
+    "products.discontinued": {
+      "replaces": "Lo sentimos-este producto ya no está disponible",
+      "text": "Lo sentimos, este producto ya no está disponible"
+    },
+    "products.emailafriend": {
+      "replaces": "Enviar un correo electrónico a un amigo",
+      "text": "Enviar por correo a un amigo"
+    },
+    "products.emailafriend.onlyregisteredusers": {
+      "replaces": "Solo los clientes registrados pueden usar un correo electrónico con una función de amigo",
+      "text": "Solo los clientes registrados pueden enviar productos a un amigo"
+    },
+    "products.emailafriend.title": {
+      "replaces": "Enviar un correo electrónico a un amigo",
+      "text": "Enviar por correo a un amigo"
+    },
+    "products.estimateshipping.noselectedshippingoption": {
+      "replaces": "Por favor, seleccione la dirección a la que desea enviar",
+      "text": "Calcular el costo de envío"
+    },
+    "products.estimateshipping.toaddress": {
+      "replaces": "Para",
+      "text": "a"
+    },
+    "products.excltaxsuffix": {
+      "replaces": "{0} excl impuestos",
+      "text": "{0} sin impuestos"
+    },
+    "products.giftcard.senderemail": {
+      "replaces": "Su email",
+      "text": "Su correo electrónico"
+    },
+    "products.giftcard.sendername": {
+      "replaces": "Te llamas",
+      "text": "Su nombre"
+    },
+    "products.gtin": {
+      "replaces": "Gtin",
+      "text": "GTIN"
+    },
+    "products.incltaxsuffix": {
+      "replaces": "{0} incl impuestos",
+      "text": "{0} con impuestos"
+    },
+    "products.newproducts": {
+      "replaces": "Nuevos productos",
+      "text": "Productos nuevos"
+    },
+    "products.newproducts.rss": {
+      "replaces": "Rss",
+      "text": "RSS"
+    },
+    "products.price.rental.days": {
+      "replaces": "{0} por {1} día (s)",
+      "text": "{0} por {1} día(s)"
+    },
+    "products.price.rental.months": {
+      "replaces": "{0} por {1} mes (s)",
+      "text": "{0} por {1} mes(s)"
+    },
+    "products.price.rental.weeks": {
+      "replaces": "{0} por {1} semana (s)",
+      "text": "{0} por {1} semana(s)"
+    },
+    "products.price.rental.years": {
+      "replaces": "{0} por {1} año (s)",
+      "text": "{0} por {1} año(s)"
+    },
+    "products.price.taxshipping.excltax": {
+      "replaces": "excluyendo < a href = \"{0}\" > Shipping </a>",
+      "text": "no incluye <a href=\"{0}\">el envío</a>"
+    },
+    "products.price.taxshipping.incltax": {
+      "replaces": "excluyendo < a href = \"{0}\" > Shipping </a>",
+      "text": "no incluye <a href=\"{0}\">el envío</a>"
+    },
+    "products.productattributes.dropdownlist.defaultitem": {
+      "replaces": "Por favor, elije",
+      "text": "Seleccione"
+    },
+    "products.productattributes.priceadjustment": {
+      "replaces": "{0} [{1} {2}]",
+      "text": "{0} [{1}{2}]"
+    },
+    "products.producthasbeenaddedtocomparelist.link": {
+      "replaces": "El producto se ha añadido a su < a href = \"{0}\" > comparación de productos </a>",
+      "text": "El producto se ha añadido a su <a href=\"{0}\">comparación de productos</a>"
+    },
+    "products.producthasbeenaddedtothecart": {
+      "replaces": "El producto ha sido añadido a su carrito de compras",
+      "text": "El producto se ha añadido a su carrito de compras"
+    },
+    "products.producthasbeenaddedtothecart.link": {
+      "replaces": "El producto se ha añadido a su < a href = \"{0}\" > carrito de la compra </a>",
+      "text": "El producto se ha añadido a su <a href=\"{0}\">carrito de compras</a>"
+    },
+    "products.producthasbeenaddedtothewishlist.link": {
+      "replaces": "El producto se ha añadido a su < a href = \"{0}\" > lista de deseos </a>",
+      "text": "El producto se ha añadido a su <a href=\"{0}\">lista de deseos</a>"
+    },
+    "products.sku": {
+      "replaces": "Sku",
+      "text": "SKU"
+    },
+    "products.tags.count": {
+      "replaces": "{0}",
+      "text": "({0})"
+    },
+    "products.tags.productstaggedwith": {
+      "replaces": "Productos etiquetados con ' {0} '",
+      "text": "Productos etiquetados con '{0}'"
+    },
+    "products.tierprices": {
+      "replaces": "SALTOS de precio-cuanto más compre, más ahorrará",
+      "text": "Precios por cantidad: cuanto más compre, más ahorra"
+    },
+    "products.wishlist.addtowishlist.update": {
+      "replaces": "Actualización",
+      "text": "Actualizar"
+    },
+    "profile.joindate": {
+      "replaces": "Fecha de Unión",
+      "text": "Fecha de registro"
+    },
+    "returnrequests.returnreason": {
+      "replaces": "Razón de la vuelta",
+      "text": "Motivo de la devolución"
+    },
+    "returnrequests.selectproduct(s)": {
+      "replaces": "¿Qué elementos desea devolver?",
+      "text": "¿Qué artículos desea devolver?"
+    },
+    "returnrequests.title": {
+      "replaces": "Devolver artículo (s) de < a href = \"{0}\" > orden # {1} </a>",
+      "text": "Devolver artículo(s) del <a href=\"{0}\">pedido #{1}</a>"
+    },
+    "returnrequests.uploadedfile": {
+      "replaces": "Carga (cualquier documento adicional, escaneo, etc)",
+      "text": "Subir archivo (documento adicional, imagen, etc.)"
+    },
+    "returnrequests.whyreturning": {
+      "replaces": "¿Por qué regresas estos artículos?",
+      "text": "¿Por qué devuelve estos artículos?"
+    },
+    "returnrequests.withdrawal.submit": {
+      "replaces": "Enviar solicitud de retiro",
+      "text": "Enviar solicitud"
+    },
+    "returnrequests.withdrawal.submitted": {
+      "replaces": "Su retiro se ha enviado con éxito.",
+      "text": "Su solicitud se ha enviado correctamente."
+    },
+    "returnrequests.withdrawal.title": {
+      "replaces": "Retirar contrato para <a href=\\\"{0}\\\">pedido #{1}</a>",
+      "text": "Desistir de la compra del <a href=\"{0}\">pedido #{1}</a>"
+    },
+    "reviews": {
+      "replaces": "Comentarios",
+      "text": "Opiniones"
+    },
+    "reviews.alreadyaddedproductreviews": {
+      "replaces": "La reseña del producto ya fue añadida para este producto",
+      "text": "Ya opinó sobre este producto"
+    },
+    "reviews.existingreviews": {
+      "replaces": "Revisiones existentes",
+      "text": "Opiniones"
+    },
+    "reviews.fields.rating": {
+      "replaces": "Valorar",
+      "text": "Calificación"
+    },
+    "reviews.fields.reviewtext": {
+      "replaces": "Revisar texto",
+      "text": "Opinión"
+    },
+    "reviews.fields.reviewtext.required": {
+      "replaces": "Es necesario revisar el texto.",
+      "text": "Se requiere el texto de la opinión."
+    },
+    "reviews.fields.title": {
+      "replaces": "Título de la revisión",
+      "text": "Título de la opinión"
+    },
+    "reviews.fields.title.maxlengthvalidation": {
+      "replaces": "La longitud máxima del título de revisión del producto es {0} caracteres",
+      "text": "El título de la opinión puede tener {0} caracteres como máximo"
+    },
+    "reviews.fields.title.required": {
+      "replaces": "El título de la revisión es obligatorio.",
+      "text": "Se requiere el título de la opinión."
+    },
+    "reviews.helpfulness.onlyregistered": {
+      "replaces": "Solo los clientes registrados pueden establecer la utilidad de revisión",
+      "text": "Solo los clientes registrados pueden votar si una opinión es útil"
+    },
+    "reviews.helpfulness.washelpful?": {
+      "replaces": "¿Fue útil esta reseña?",
+      "text": "¿Le sirvió esta opinión?"
+    },
+    "reviews.onlyregistereduserscanwritereviews": {
+      "replaces": "Solo los usuarios registrados pueden escribir comentarios",
+      "text": "Solo los usuarios registrados pueden escribir opiniones"
+    },
+    "reviews.overview.first": {
+      "replaces": "Sea el primero en revisar este producto",
+      "text": "Sea el primero en opinar sobre este producto"
+    },
+    "reviews.overview.reviews": {
+      "replaces": "revisión (es)",
+      "text": "opinión(es)"
+    },
+    "reviews.productreviewpossibleonlyafterpurchasing": {
+      "replaces": "El producto se puede revisar sólo después de comprarlo",
+      "text": "Solo se puede opinar sobre un producto después de comprarlo"
+    },
+    "reviews.reply": {
+      "replaces": "Un gerente respondió a esta opinión",
+      "text": "Un responsable de la tienda respondió a esta opinión"
+    },
+    "reviews.seeafterapproving": {
+      "replaces": "Verá la revisión del producto después de aprobar por un administrador de la tienda.",
+      "text": "Verá su opinión cuando la apruebe un administrador de la tienda."
+    },
+    "reviews.submitbutton": {
+      "replaces": "Enviar comentario",
+      "text": "Enviar opinión"
+    },
+    "reviews.successfullyadded": {
+      "replaces": "La revisión del producto se ha agregado correctamente.",
+      "text": "La opinión se ha agregado correctamente."
+    },
+    "reviews.totalreviews": {
+      "replaces": "{0} revisión (es)",
+      "text": "{0} opinión(es)"
+    },
+    "reviews.write": {
+      "replaces": "Escribe tu propio comentario",
+      "text": "Escriba su opinión"
+    },
+    "rewardpoints.activatedlater": {
+      "replaces": "Los puntos se activarán en {0}",
+      "text": "Los puntos se activarán el {0}"
+    },
+    "rewardpoints.history": {
+      "replaces": "Historia",
+      "text": "Historial"
+    },
+    "rewardpoints.message.earnedfororder": {
+      "replaces": "Promoción obtenida para el pedido # {0}",
+      "text": "Puntos ganados por el pedido #{0}"
+    },
+    "rewardpoints.message.redeemedfororder": {
+      "replaces": "Canjeado por pedido # {0}",
+      "text": "Canjeados en el pedido #{0}"
+    },
+    "rewardpoints.message.reducedfororder": {
+      "replaces": "Promoción reducida para el pedido # {0}",
+      "text": "Puntos descontados por el pedido #{0}"
+    },
+    "rewardpoints.message.returnedfororder": {
+      "replaces": "Devuelto por orden # {0}",
+      "text": "Devueltos por el pedido #{0}"
+    },
+    "search": {
+      "replaces": "Búsqueda",
+      "text": "Buscar"
+    },
+    "search.button": {
+      "replaces": "Búsqueda",
+      "text": "Buscar"
+    },
+    "search.includesubcategories": {
+      "replaces": "Búsqueda automática de subcategorías",
+      "text": "Buscar también en las subcategorías"
+    },
+    "search.searchterm": {
+      "replaces": "Palabra clave Search",
+      "text": "Palabra clave"
+    },
+    "search.searchtermminimumlengthisncharacters": {
+      "replaces": "Término de búsqueda longitud mínima es {0} caracteres",
+      "text": "La búsqueda debe tener al menos {0} caracteres"
+    },
+    "shipping.estimateshippingpopup.shippingoption.isnotfound": {
+      "replaces": "No se ha encontrado la seleccion de opción de envío",
+      "text": "No se encontró la opción de envío seleccionada"
+    },
+    "shipping.estimateshippingpopup.stateprovince": {
+      "replaces": "Estado/provincia",
+      "text": "Región / provincia"
+    },
+    "shoppingcart.addtocart.update": {
+      "replaces": "Actualización",
+      "text": "Actualizar"
+    },
+    "shoppingcart.cartisempty": {
+      "replaces": "¡ Su carrito de compras está vacío!",
+      "text": "¡Su carrito de compras está vacío!"
+    },
+    "shoppingcart.crosssells": {
+      "replaces": "En función de su selección, puede interesarle los siguientes elementos",
+      "text": "Según su selección, también pueden interesarle estos productos"
+    },
+    "shoppingcart.discountcouponcode.currentcode": {
+      "replaces": "Código de cupón introducido-{0}",
+      "text": "Código de cupón ingresado: {0}"
+    },
+    "shoppingcart.estimateshipping.button": {
+      "replaces": "Estimación del envío",
+      "text": "Calcular envío"
+    },
+    "shoppingcart.fileuploaded": {
+      "replaces": "Su archivo cargado correctamente!",
+      "text": "¡El archivo se subió correctamente!"
+    },
+    "shoppingcart.headerquantity": {
+      "replaces": "{0}",
+      "text": "({0})"
+    },
+    "shoppingcart.itemyousave": {
+      "replaces": "Guardar: {0}",
+      "text": "Ahorra: {0}"
+    },
+    "shoppingcart.maximumquantity": {
+      "replaces": "La cantidad máxima permitida para la compra es {0}.",
+      "text": "La cantidad máxima por compra es {0}."
+    },
+    "shoppingcart.mini.items": {
+      "replaces": "{0} artículo (s)",
+      "text": "{0} artículo(s)"
+    },
+    "shoppingcart.preorder": {
+      "replaces": "Pre-pedido",
+      "text": "Reservar"
+    },
+    "shoppingcart.preorderavailability": {
+      "replaces": "disponibilidad previa al pedido",
+      "text": "disponible desde"
+    },
+    "shoppingcart.product(s)": {
+      "replaces": "Producto (s)",
+      "text": "Producto(s)"
+    },
+    "shoppingcart.productdeleted": {
+      "replaces": "El producto se borra",
+      "text": "El producto está eliminado"
+    },
+    "shoppingcart.productunpublished": {
+      "replaces": "El producto no se publica",
+      "text": "El producto no está publicado"
+    },
+    "shoppingcart.quantityexceedsstock": {
+      "replaces": "Su cantidad excede el stock disponible. La cantidad máxima que se puede Agregar es {0}.",
+      "text": "La cantidad supera el stock disponible. Puede agregar {0} como máximo."
+    },
+    "shoppingcart.recipientemailerror": {
+      "replaces": "Escriba un correo electrónico de destinatario válido",
+      "text": "Ingrese un correo electrónico de destinatario válido"
+    },
+    "shoppingcart.recipientnameerror": {
+      "replaces": "Introduzca el nombre de destinatario válido",
+      "text": "Ingrese un nombre de destinatario válido"
+    },
+    "shoppingcart.rent": {
+      "replaces": "Alquiler",
+      "text": "Arrendar"
+    },
+    "shoppingcart.rental.formatteddate": {
+      "replaces": "Fecha de Inicio: {0}. fecha de finalización: {1}.",
+      "text": "Fecha de inicio: {0}. Fecha de término: {1}."
+    },
+    "shoppingcart.rental.startdatelessenddate": {
+      "replaces": "La fecha de inicio del alquiler debe ser inferior a la fecha de finalización",
+      "text": "La fecha de inicio del arriendo debe ser anterior a la de término"
+    },
+    "shoppingcart.rental.startdateshouldbefuture": {
+      "replaces": "La fecha de inicio del alquiler debe ser la fecha futura",
+      "text": "La fecha de inicio del arriendo debe ser futura"
+    },
+    "shoppingcart.senderemailerror": {
+      "replaces": "Escriba el correo electrónico del remitente válido",
+      "text": "Ingrese un correo electrónico de remitente válido"
+    },
+    "shoppingcart.sendernameerror": {
+      "replaces": "Escriba el nombre del remitente válido",
+      "text": "Ingrese un nombre de remitente válido"
+    },
+    "shoppingcart.sku": {
+      "replaces": "Sku",
+      "text": "SKU"
+    },
+    "shoppingcart.taxshipping.excltax": {
+      "replaces": "Todos los precios se introducen excluyendo impuestos. Excluyendo < a href = \"{0}\" > Shipping </a>",
+      "text": "Todos los precios son sin impuestos y no incluyen <a href=\"{0}\">el envío</a>"
+    },
+    "shoppingcart.taxshipping.incltax": {
+      "replaces": "Todos los precios se introducen incluyendo impuestos. Excluyendo < a href = \"{0}\" > Shipping </a>",
+      "text": "Todos los precios incluyen impuestos y no incluyen <a href=\"{0}\">el envío</a>"
+    },
+    "shoppingcart.totals.calculatedduringcheckout": {
+      "replaces": "Calculado durante el checkout",
+      "text": "Se calcula al finalizar el pedido"
+    },
+    "shoppingcart.totals.giftcardinfo.code": {
+      "replaces": "{0}",
+      "text": "({0})"
+    },
+    "shoppingcart.totals.paymentmethodadditionalfee": {
+      "replaces": "Método de pago cargo adicional",
+      "text": "Cargo adicional del método de pago"
+    },
+    "shoppingcart.totals.shipping.method": {
+      "replaces": "{0}",
+      "text": "({0})"
+    },
+    "tax.exclusive": {
+      "replaces": "Mostrar precios impuestos exclusivos",
+      "text": "Mostrar precios sin impuestos"
+    },
+    "tax.inclusive": {
+      "replaces": "Mostrar precios impuestos incluidos",
+      "text": "Mostrar precios con impuestos"
+    },
+    "validation.password.lengthvalidation": {
+      "replaces": "debe tener al menos {0} caracteres y no mayor que {1} caracteres",
+      "text": "debe tener entre {0} y {1} caracteres"
+    },
+    "wishlist.cartisempty": {
+      "replaces": "¡ La lista de deseos está vacía!",
+      "text": "¡La lista de deseos está vacía!"
+    },
+    "wishlist.emailafriend": {
+      "replaces": "Enviar un correo electrónico a un amigo",
+      "text": "Enviar por correo a un amigo"
+    },
+    "wishlist.emailafriend.onlyregisteredusers": {
+      "replaces": "Solo los clientes registrados pueden usar un correo electrónico con una función de amigo",
+      "text": "Solo los clientes registrados pueden enviar la lista a un amigo"
+    },
+    "wishlist.headerquantity": {
+      "replaces": "{0}",
+      "text": "({0})"
+    },
+    "wishlist.taxshipping.excltax": {
+      "replaces": "Todos los precios se introducen excluyendo impuestos. Excluyendo < a href = \"{0}\" > Shipping </a>",
+      "text": "Todos los precios son sin impuestos y no incluyen <a href=\"{0}\">el envío</a>"
+    },
+    "wishlist.taxshipping.incltax": {
+      "replaces": "Todos los precios se introducen incluyendo impuestos. Excluyendo < a href = \"{0}\" > Shipping </a>",
+      "text": "Todos los precios incluyen impuestos y no incluyen <a href=\"{0}\">el envío</a>"
+    }
+  },
+  "topics": {
+    "AboutUs": {
+      "body": {
+        "replaces": "<p>Put your &quot;About Us&quot; information here. You can edit this in the admin site.</p>",
+        "text": "<p>Escribe aquí la información de tu empresa. Puedes editar este texto en la administración.</p>"
+      },
+      "title": {
+        "replaces": "About us",
+        "text": "Quiénes somos"
+      }
+    },
+    "CheckoutAsGuestOrRegister": {
+      "body": {
+        "replaces": "<p><strong>Register and save time!</strong><br />Register with us for future convenience:</p><ul><li>Fast and easy check out</li><li>Easy access to your order history and status</li></ul>",
+        "text": "<p><strong>¡Regístrese y ahorre tiempo!</strong><br />Con una cuenta puede:</p><ul><li>Comprar más rápido</li><li>Ver sus pedidos y su estado</li></ul>"
+      }
+    },
+    "ConditionsOfUse": {
+      "body": {
+        "replaces": "<p>Put your conditions of use information here. You can edit this in the admin site.</p>",
+        "text": "<p>Escribe aquí las condiciones de uso. Puedes editar este texto en la administración.</p>"
+      },
+      "title": {
+        "replaces": "Conditions of Use",
+        "text": "Condiciones de uso"
+      }
+    },
+    "ContactUs": {
+      "body": {
+        "replaces": "<p>Put your contact information here. You can edit this in the admin site.</p>",
+        "text": "<p>Escribe aquí la información de contacto. Puedes editar este texto en la administración.</p>"
+      }
+    },
+    "HomepageText": {
+      "body": {
+        "replaces": "<p>Online shopping is the process consumers go through to purchase products or services over the Internet. You can edit this in the admin site.</p><p>If you have questions, see the <a href=\"http://docs.nopcommerce.com/\">Documentation</a>, or post in the <a href=\"https://www.nopcommerce.com/boards/\">Forums</a> at <a href=\"https://www.nopcommerce.com\">nopCommerce.com</a></p>",
+        "text": "<p>Escribe aquí la presentación de tu tienda. Puedes editar este texto en la administración.</p>"
+      },
+      "title": {
+        "replaces": "Welcome to our store",
+        "text": "Bienvenido a nuestra tienda"
+      }
+    },
+    "LoginRegistrationInfo": {
+      "body": {
+        "replaces": "<p>Put your login / registration information here. You can edit this in the admin site.</p>",
+        "text": "<p>Escribe aquí la información sobre el inicio de sesión y el registro. Puedes editar este texto en la administración.</p>"
+      },
+      "title": {
+        "replaces": "About login / registration",
+        "text": "Acerca del inicio de sesión y el registro"
+      }
+    },
+    "PrivacyInfo": {
+      "body": {
+        "replaces": "<p>Put your privacy policy information here. You can edit this in the admin site.</p>",
+        "text": "<p>Escribe aquí la política de privacidad. Puedes editar este texto en la administración.</p>"
+      },
+      "title": {
+        "replaces": "Privacy notice",
+        "text": "Aviso de privacidad"
+      }
+    },
+    "PageNotFound": {
+      "body": {
+        "replaces": "<p><strong>The page you requested was not found, and we have a fine guess why.</strong></p><ul><li>If you typed the URL directly, please make sure the spelling is correct.</li><li>The page no longer exists. In this case, we profusely apologize for the inconvenience and for any damage this may cause.</li></ul>",
+        "text": "<p><strong>No encontramos la página que busca.</strong></p><ul><li>Si escribió la dirección, revise que esté correcta.</li><li>Es posible que la página ya no exista.</li></ul>"
+      }
+    },
+    "ShippingInfo": {
+      "body": {
+        "replaces": "<p>Put your shipping &amp; returns information here. You can edit this in the admin site.</p>",
+        "text": "<p>Escribe aquí la información de despachos y devoluciones. Puedes editar este texto en la administración.</p>"
+      },
+      "title": {
+        "replaces": "Shipping & returns",
+        "text": "Despachos y devoluciones"
+      }
+    },
+    "ApplyVendor": {
+      "body": {
+        "replaces": "<p>Put your apply vendor instructions here. You can edit this in the admin site.</p>",
+        "text": "<p>Escribe aquí las instrucciones para ser proveedor. Puedes editar este texto en la administración.</p>"
+      }
+    },
+    "VendorTermsOfService": {
+      "body": {
+        "replaces": "<p>Put your terms of service information here. You can edit this in the admin site.</p>",
+        "text": "<p>Escribe aquí los términos de servicio. Puedes editar este texto en la administración.</p>"
+      },
+      "title": {
+        "replaces": "Terms of services for vendors",
+        "text": "Términos de servicio para proveedores"
+      }
+    }
+  },
+  "names": {
+    "Menu": {
+      "Categories": "Categorías",
+      "Menu": "Menú",
+      "Information": "Información",
+      "Customer service": "Servicio al cliente",
+      "My account": "Mi cuenta"
+    },
+    "MenuItem": {
+      "Home page": "Inicio",
+      "New products": "Productos nuevos",
+      "Search": "Buscar",
+      "My account": "Mi cuenta",
+      "Contact us": "Contáctenos",
+      "Sitemap": "Mapa del sitio",
+      "Recently viewed products": "Productos vistos recientemente",
+      "Compare products list": "Comparar productos",
+      "Orders": "Pedidos",
+      "Withdraw contract": "Desistir de la compra",
+      "Addresses": "Direcciones",
+      "Shopping cart": "Carrito de compras",
+      "Wishlist": "Lista de deseos",
+      "Apply for vendor account": "Solicitar cuenta de proveedor"
+    },
+    "DeliveryDate": {
+      "1-2 days": "1 a 2 días",
+      "3-5 days": "3 a 5 días",
+      "1 week": "1 semana"
+    },
+    "ProductAvailabilityRange": {
+      "2-4 days": "2 a 4 días",
+      "7-10 days": "7 a 10 días",
+      "2 weeks": "2 semanas"
+    },
+    "ReturnRequestReason": {
+      "Received Wrong Product": "Recibí un producto equivocado",
+      "Wrong Product Ordered": "Pedí un producto equivocado",
+      "There Was A Problem With The Product": "El producto tenía un problema"
+    },
+    "ReturnRequestAction": {
+      "Repair": "Reparación",
+      "Replacement": "Cambio",
+      "Store Credit": "Crédito en la tienda"
+    },
+    "NewsLetterSubscriptionType": {
+      "Newsletter": "Boletín"
+    },
+    "CustomerRole": {
+      "Administrators": "Administradores",
+      "Registered": "Registrados",
+      "Guests": "Invitados",
+      "Vendors": "Proveedores",
+      "Forum Moderators": "Moderadores del foro"
+    }
+  },
+  "countries": {
+    "AF": {
+      "replaces": "Afghanistan",
+      "text": "Afganistán"
+    },
+    "AX": {
+      "replaces": "Åland Islands",
+      "text": "Islas Åland"
+    },
+    "DZ": {
+      "replaces": "Algeria",
+      "text": "Argelia"
+    },
+    "AS": {
+      "replaces": "American Samoa",
+      "text": "Samoa Americana"
+    },
+    "AI": {
+      "replaces": "Anguilla",
+      "text": "Anguila"
+    },
+    "AQ": {
+      "replaces": "Antarctica",
+      "text": "Antártida"
+    },
+    "AG": {
+      "replaces": "Antigua and Barbuda",
+      "text": "Antigua y Barbuda"
+    },
+    "AZ": {
+      "replaces": "Azerbaijan",
+      "text": "Azerbaiyán"
+    },
+    "BH": {
+      "replaces": "Bahrain",
+      "text": "Baréin"
+    },
+    "BD": {
+      "replaces": "Bangladesh",
+      "text": "Bangladés"
+    },
+    "BY": {
+      "replaces": "Belarus",
+      "text": "Bielorrusia"
+    },
+    "BE": {
+      "replaces": "Belgium",
+      "text": "Bélgica"
+    },
+    "BZ": {
+      "replaces": "Belize",
+      "text": "Belice"
+    },
+    "BJ": {
+      "replaces": "Benin",
+      "text": "Benín"
+    },
+    "BM": {
+      "replaces": "Bermuda",
+      "text": "Bermudas"
+    },
+    "BT": {
+      "replaces": "Bhutan",
+      "text": "Bután"
+    },
+    "BO": {
+      "replaces": "Bolivia (Plurinational State of)",
+      "text": "Bolivia"
+    },
+    "BQ": {
+      "replaces": "Bonaire, Sint Eustatius and Saba",
+      "text": "Caribe neerlandés"
+    },
+    "BA": {
+      "replaces": "Bosnia and Herzegovina",
+      "text": "Bosnia y Herzegovina"
+    },
+    "BW": {
+      "replaces": "Botswana",
+      "text": "Botsuana"
+    },
+    "BV": {
+      "replaces": "Bouvet Island",
+      "text": "Isla Bouvet"
+    },
+    "BR": {
+      "replaces": "Brazil",
+      "text": "Brasil"
+    },
+    "IO": {
+      "replaces": "British Indian Ocean Territory",
+      "text": "Territorio Británico del Océano Índico"
+    },
+    "BN": {
+      "replaces": "Brunei Darussalam",
+      "text": "Brunéi"
+    },
+    "KH": {
+      "replaces": "Cambodia",
+      "text": "Camboya"
+    },
+    "CM": {
+      "replaces": "Cameroon",
+      "text": "Camerún"
+    },
+    "CA": {
+      "replaces": "Canada",
+      "text": "Canadá"
+    },
+    "KY": {
+      "replaces": "Cayman Islands",
+      "text": "Islas Caimán"
+    },
+    "CF": {
+      "replaces": "Central African Republic",
+      "text": "República Centroafricana"
+    },
+    "CX": {
+      "replaces": "Christmas Island",
+      "text": "Isla de Navidad"
+    },
+    "CC": {
+      "replaces": "Cocos (Keeling) Islands",
+      "text": "Islas Cocos"
+    },
+    "KM": {
+      "replaces": "Comoros",
+      "text": "Comoras"
+    },
+    "CG": {
+      "replaces": "Congo",
+      "text": "República del Congo"
+    },
+    "CD": {
+      "replaces": "Congo (Democratic Republic of the)",
+      "text": "República Democrática del Congo"
+    },
+    "CK": {
+      "replaces": "Cook Islands",
+      "text": "Islas Cook"
+    },
+    "CI": {
+      "replaces": "Côte d'Ivoire",
+      "text": "Costa de Marfil"
+    },
+    "HR": {
+      "replaces": "Croatia",
+      "text": "Croacia"
+    },
+    "CW": {
+      "replaces": "Curaçao",
+      "text": "Curazao"
+    },
+    "CY": {
+      "replaces": "Cyprus",
+      "text": "Chipre"
+    },
+    "CZ": {
+      "replaces": "Czechia",
+      "text": "Chequia"
+    },
+    "DK": {
+      "replaces": "Denmark",
+      "text": "Dinamarca"
+    },
+    "DJ": {
+      "replaces": "Djibouti",
+      "text": "Yibuti"
+    },
+    "DO": {
+      "replaces": "Dominican Republic",
+      "text": "República Dominicana"
+    },
+    "EG": {
+      "replaces": "Egypt",
+      "text": "Egipto"
+    },
+    "GQ": {
+      "replaces": "Equatorial Guinea",
+      "text": "Guinea Ecuatorial"
+    },
+    "SZ": {
+      "replaces": "Eswatini",
+      "text": "Esuatini"
+    },
+    "ET": {
+      "replaces": "Ethiopia",
+      "text": "Etiopía"
+    },
+    "FK": {
+      "replaces": "Falkland Islands (Malvinas)",
+      "text": "Islas Malvinas"
+    },
+    "FO": {
+      "replaces": "Faroe Islands",
+      "text": "Islas Feroe"
+    },
+    "FJ": {
+      "replaces": "Fiji",
+      "text": "Fiyi"
+    },
+    "FI": {
+      "replaces": "Finland",
+      "text": "Finlandia"
+    },
+    "FR": {
+      "replaces": "France",
+      "text": "Francia"
+    },
+    "GF": {
+      "replaces": "French Guiana",
+      "text": "Guayana Francesa"
+    },
+    "PF": {
+      "replaces": "French Polynesia",
+      "text": "Polinesia Francesa"
+    },
+    "TF": {
+      "replaces": "French Southern Territories",
+      "text": "Territorios Australes Franceses"
+    },
+    "GA": {
+      "replaces": "Gabon",
+      "text": "Gabón"
+    },
+    "DE": {
+      "replaces": "Germany",
+      "text": "Alemania"
+    },
+    "GR": {
+      "replaces": "Greece",
+      "text": "Grecia"
+    },
+    "GL": {
+      "replaces": "Greenland",
+      "text": "Groenlandia"
+    },
+    "GD": {
+      "replaces": "Grenada",
+      "text": "Granada"
+    },
+    "GP": {
+      "replaces": "Guadeloupe",
+      "text": "Guadalupe"
+    },
+    "GG": {
+      "replaces": "Guernsey",
+      "text": "Guernesey"
+    },
+    "GW": {
+      "replaces": "Guinea-Bissau",
+      "text": "Guinea-Bisáu"
+    },
+    "HT": {
+      "replaces": "Haiti",
+      "text": "Haití"
+    },
+    "HM": {
+      "replaces": "Heard Island and McDonald Islands",
+      "text": "Islas Heard y McDonald"
+    },
+    "VA": {
+      "replaces": "Holy See",
+      "text": "Ciudad del Vaticano"
+    },
+    "HK": {
+      "replaces": "Hong Kong",
+      "text": "RAE de Hong Kong (China)"
+    },
+    "HU": {
+      "replaces": "Hungary",
+      "text": "Hungría"
+    },
+    "IS": {
+      "replaces": "Iceland",
+      "text": "Islandia"
+    },
+    "IR": {
+      "replaces": "Iran (Islamic Republic of)",
+      "text": "Irán"
+    },
+    "IQ": {
+      "replaces": "Iraq",
+      "text": "Irak"
+    },
+    "IE": {
+      "replaces": "Ireland",
+      "text": "Irlanda"
+    },
+    "IM": {
+      "replaces": "Isle of Man",
+      "text": "Isla de Man"
+    },
+    "IT": {
+      "replaces": "Italy",
+      "text": "Italia"
+    },
+    "JP": {
+      "replaces": "Japan",
+      "text": "Japón"
+    },
+    "JO": {
+      "replaces": "Jordan",
+      "text": "Jordania"
+    },
+    "KZ": {
+      "replaces": "Kazakhstan",
+      "text": "Kazajistán"
+    },
+    "KE": {
+      "replaces": "Kenya",
+      "text": "Kenia"
+    },
+    "KP": {
+      "replaces": "Korea (Democratic People's Republic of)",
+      "text": "Corea del Norte"
+    },
+    "KR": {
+      "replaces": "Korea (Republic of)",
+      "text": "Corea del Sur"
+    },
+    "KG": {
+      "replaces": "Kyrgyzstan",
+      "text": "Kirguistán"
+    },
+    "LA": {
+      "replaces": "Lao People's Democratic Republic",
+      "text": "Laos"
+    },
+    "LV": {
+      "replaces": "Latvia",
+      "text": "Letonia"
+    },
+    "LB": {
+      "replaces": "Lebanon",
+      "text": "Líbano"
+    },
+    "LS": {
+      "replaces": "Lesotho",
+      "text": "Lesoto"
+    },
+    "LY": {
+      "replaces": "Libya",
+      "text": "Libia"
+    },
+    "LT": {
+      "replaces": "Lithuania",
+      "text": "Lituania"
+    },
+    "LU": {
+      "replaces": "Luxembourg",
+      "text": "Luxemburgo"
+    },
+    "MO": {
+      "replaces": "Macao",
+      "text": "RAE de Macao (China)"
+    },
+    "MK": {
+      "replaces": "North Macedonia",
+      "text": "Macedonia del Norte"
+    },
+    "MW": {
+      "replaces": "Malawi",
+      "text": "Malaui"
+    },
+    "MY": {
+      "replaces": "Malaysia",
+      "text": "Malasia"
+    },
+    "MV": {
+      "replaces": "Maldives",
+      "text": "Maldivas"
+    },
+    "MH": {
+      "replaces": "Marshall Islands",
+      "text": "Islas Marshall"
+    },
+    "MQ": {
+      "replaces": "Martinique",
+      "text": "Martinica"
+    },
+    "MU": {
+      "replaces": "Mauritius",
+      "text": "Mauricio"
+    },
+    "MX": {
+      "replaces": "Mexico",
+      "text": "México"
+    },
+    "FM": {
+      "replaces": "Micronesia (Federated States of)",
+      "text": "Micronesia"
+    },
+    "MD": {
+      "replaces": "Moldova (Republic of)",
+      "text": "Moldavia"
+    },
+    "MC": {
+      "replaces": "Monaco",
+      "text": "Mónaco"
+    },
+    "MA": {
+      "replaces": "Morocco",
+      "text": "Marruecos"
+    },
+    "MM": {
+      "replaces": "Myanmar",
+      "text": "Myanmar (Birmania)"
+    },
+    "NL": {
+      "replaces": "Netherlands",
+      "text": "Países Bajos"
+    },
+    "NC": {
+      "replaces": "New Caledonia",
+      "text": "Nueva Caledonia"
+    },
+    "NZ": {
+      "replaces": "New Zealand",
+      "text": "Nueva Zelanda"
+    },
+    "NE": {
+      "replaces": "Niger",
+      "text": "Níger"
+    },
+    "NF": {
+      "replaces": "Norfolk Island",
+      "text": "Isla Norfolk"
+    },
+    "MP": {
+      "replaces": "Northern Mariana Islands",
+      "text": "Islas Marianas del Norte"
+    },
+    "NO": {
+      "replaces": "Norway",
+      "text": "Noruega"
+    },
+    "OM": {
+      "replaces": "Oman",
+      "text": "Omán"
+    },
+    "PK": {
+      "replaces": "Pakistan",
+      "text": "Pakistán"
+    },
+    "PW": {
+      "replaces": "Palau",
+      "text": "Palaos"
+    },
+    "PS": {
+      "replaces": "Palestine, State of",
+      "text": "Territorios Palestinos"
+    },
+    "PA": {
+      "replaces": "Panama",
+      "text": "Panamá"
+    },
+    "PG": {
+      "replaces": "Papua New Guinea",
+      "text": "Papúa Nueva Guinea"
+    },
+    "PE": {
+      "replaces": "Peru",
+      "text": "Perú"
+    },
+    "PH": {
+      "replaces": "Philippines",
+      "text": "Filipinas"
+    },
+    "PN": {
+      "replaces": "Pitcairn",
+      "text": "Islas Pitcairn"
+    },
+    "PL": {
+      "replaces": "Poland",
+      "text": "Polonia"
+    },
+    "QA": {
+      "replaces": "Qatar",
+      "text": "Catar"
+    },
+    "RE": {
+      "replaces": "Réunion",
+      "text": "Reunión"
+    },
+    "RO": {
+      "replaces": "Romania",
+      "text": "Rumania"
+    },
+    "RU": {
+      "replaces": "Russian Federation",
+      "text": "Rusia"
+    },
+    "RW": {
+      "replaces": "Rwanda",
+      "text": "Ruanda"
+    },
+    "BL": {
+      "replaces": "Saint Barthélemy",
+      "text": "San Bartolomé"
+    },
+    "SH": {
+      "replaces": "Saint Helena, Ascension and Tristan da Cunha",
+      "text": "Santa Elena"
+    },
+    "KN": {
+      "replaces": "Saint Kitts and Nevis",
+      "text": "San Cristóbal y Nieves"
+    },
+    "LC": {
+      "replaces": "Saint Lucia",
+      "text": "Santa Lucía"
+    },
+    "MF": {
+      "replaces": "Saint Martin (French part)",
+      "text": "San Martín"
+    },
+    "PM": {
+      "replaces": "Saint Pierre and Miquelon",
+      "text": "San Pedro y Miquelón"
+    },
+    "VC": {
+      "replaces": "Saint Vincent and the Grenadines",
+      "text": "San Vicente y las Granadinas"
+    },
+    "ST": {
+      "replaces": "Sao Tome and Principe",
+      "text": "Santo Tomé y Príncipe"
+    },
+    "SA": {
+      "replaces": "Saudi Arabia",
+      "text": "Arabia Saudita"
+    },
+    "SL": {
+      "replaces": "Sierra Leone",
+      "text": "Sierra Leona"
+    },
+    "SG": {
+      "replaces": "Singapore",
+      "text": "Singapur"
+    },
+    "SX": {
+      "replaces": "Sint Maarten (Dutch part)",
+      "text": "Sint Maarten"
+    },
+    "SK": {
+      "replaces": "Slovakia",
+      "text": "Eslovaquia"
+    },
+    "SI": {
+      "replaces": "Slovenia",
+      "text": "Eslovenia"
+    },
+    "SB": {
+      "replaces": "Solomon Islands",
+      "text": "Islas Salomón"
+    },
+    "ZA": {
+      "replaces": "South Africa",
+      "text": "Sudáfrica"
+    },
+    "GS": {
+      "replaces": "South Georgia and the South Sandwich Islands",
+      "text": "Islas Georgia del Sur y Sándwich del Sur"
+    },
+    "SS": {
+      "replaces": "South Sudan",
+      "text": "Sudán del Sur"
+    },
+    "ES": {
+      "replaces": "Spain",
+      "text": "España"
+    },
+    "SD": {
+      "replaces": "Sudan",
+      "text": "Sudán"
+    },
+    "SR": {
+      "replaces": "Suriname",
+      "text": "Surinam"
+    },
+    "SJ": {
+      "replaces": "Svalbard and Jan Mayen",
+      "text": "Svalbard y Jan Mayen"
+    },
+    "SE": {
+      "replaces": "Sweden",
+      "text": "Suecia"
+    },
+    "CH": {
+      "replaces": "Switzerland",
+      "text": "Suiza"
+    },
+    "SY": {
+      "replaces": "Syrian Arab Republic",
+      "text": "Siria"
+    },
+    "TW": {
+      "replaces": "Taiwan, Province of China",
+      "text": "Taiwán"
+    },
+    "TJ": {
+      "replaces": "Tajikistan",
+      "text": "Tayikistán"
+    },
+    "TZ": {
+      "replaces": "Tanzania, United Republic of",
+      "text": "Tanzania"
+    },
+    "TH": {
+      "replaces": "Thailand",
+      "text": "Tailandia"
+    },
+    "TT": {
+      "replaces": "Trinidad and Tobago",
+      "text": "Trinidad y Tobago"
+    },
+    "TN": {
+      "replaces": "Tunisia",
+      "text": "Túnez"
+    },
+    "TR": {
+      "replaces": "Turkey",
+      "text": "Turquía"
+    },
+    "TM": {
+      "replaces": "Turkmenistan",
+      "text": "Turkmenistán"
+    },
+    "TC": {
+      "replaces": "Turks and Caicos Islands",
+      "text": "Islas Turcas y Caicos"
+    },
+    "UA": {
+      "replaces": "Ukraine",
+      "text": "Ucrania"
+    },
+    "AE": {
+      "replaces": "United Arab Emirates",
+      "text": "Emiratos Árabes Unidos"
+    },
+    "GB": {
+      "replaces": "United Kingdom of Great Britain and Northern Ireland",
+      "text": "Reino Unido"
+    },
+    "UM": {
+      "replaces": "United States Minor Outlying Islands",
+      "text": "Islas menores alejadas de EE. UU."
+    },
+    "US": {
+      "replaces": "United States of America",
+      "text": "Estados Unidos"
+    },
+    "UZ": {
+      "replaces": "Uzbekistan",
+      "text": "Uzbekistán"
+    },
+    "VE": {
+      "replaces": "Venezuela (Bolivarian Republic of)",
+      "text": "Venezuela"
+    },
+    "VG": {
+      "replaces": "Virgin Islands (British)",
+      "text": "Islas Vírgenes Británicas"
+    },
+    "VI": {
+      "replaces": "Virgin Islands (U.S.)",
+      "text": "Islas Vírgenes de EE. UU."
+    },
+    "WF": {
+      "replaces": "Wallis and Futuna",
+      "text": "Wallis y Futuna"
+    },
+    "EH": {
+      "replaces": "Western Sahara",
+      "text": "Sahara Occidental"
+    },
+    "ZW": {
+      "replaces": "Zimbabwe",
+      "text": "Zimbabue"
+    }
+  }
+}

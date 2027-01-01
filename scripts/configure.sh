@@ -26,9 +26,14 @@
 #   Host and caches them: a request with another Host, even the internal
 #   healthcheck's, gave every visitor its image URLs); the sample slider's
 #   links, which the installer stores with setup's internal URL, made
-#   relative; with a Spanish store, Spanish texts for the email templates
+#   relative, and the sample slides themselves (phones the store doesn't
+#   sell) removed; with a Spanish store, Spanish texts for the email templates
 #   that an upgrade added in English; texts missing in a language (new in an
-#   upgrade), in English.
+#   upgrade), in English; for Chile, its regions when it has none.
+# - Every run, in Spanish (config/nopcommerce/texts.es.json): the language
+#   pack's wrong or missing texts, and the menus, pages, countries and option
+#   names the installer creates in English. Only where the original text is
+#   still there, so what was edited in the admin stays.
 set -eu
 
 sql_quote() { printf "'%s'" "$(printf '%s' "$1" | sed "s/'/''/g")"; }
@@ -131,7 +136,7 @@ SQL
             # "Check / money order" used as a bank transfer.
             set_resource "${lang}" plugins.friendlyname.payments.checkmoneyorder "Transferencia bancaria"
             set_resource "${lang}" plugins.payment.checkmoneyorder.paymentmethoddescription "Pago por transferencia bancaria"
-            set_setting checkmoneyorderpaymentsettings.descriptiontext "<p>Paga por transferencia bancaria: te enviaremos los datos de la cuenta por correo y despacharemos tu pedido cuando recibamos el pago.</p><p>(Puedes editar este texto en Configuración &gt; Pagos &gt; Transferencia bancaria.)</p>"
+            set_setting checkmoneyorderpaymentsettings.descriptiontext "<p>Paga por transferencia bancaria: te enviaremos los datos de la cuenta por correo y despacharemos tu pedido cuando recibamos el pago.</p>"
         fi
         if [ "${country}" = CL ]; then
             # Postal codes are optional in Chile.
@@ -174,6 +179,8 @@ UPDATE "Store" SET "Url" = $(sql_quote "${url}"), "SslEnabled" = ${ssl}
 $(set_setting mediasettings.useabsoluteimagepath False)
 UPDATE "Setting" SET "Value" = replace("Value", '"LinkUrl":"http://127.0.0.1:8080/', '"LinkUrl":"/')
     WHERE "Name" = 'swipersettings.slides' AND "Value" LIKE '%"LinkUrl":"http://127.0.0.1:8080/%';
+UPDATE "Setting" SET "Value" = '[]'
+    WHERE "Name" = 'swipersettings.slides' AND "Value" = '[{"PictureId":1,"TitleText":"iPhone 16","LinkUrl":"/","AltText":"iPhone 16"},{"PictureId":2,"TitleText":"Salaxy S24","LinkUrl":"/","AltText":"Salaxy S24"}]';
 UPDATE "EmailAccount" SET
     "Email" = $(sql_quote "${SMTP_FROM:-noreply@example.com}"),
     "DisplayName" = $(sql_quote "${SMTP_FROM_NAME:-${NOP_STORE_NAME}}"),
@@ -189,10 +196,34 @@ UPDATE "EmailAccount" SET
     WHERE "Id" = ${account:-1};
 SQL
 
-# Texts an upgrade adds only in English: copied to the other languages, which
-# would show their internal names. Importing a newer language pack in the admin
-# replaces them.
+# Chile's regions, north to south (nopCommerce's list of states has none for
+# Chile, and the addresses would only offer "Other").
 cat >> "${sql}" <<SQL
+INSERT INTO "StateProvince" ("CountryId", "Name", "Abbreviation", "Published", "DisplayOrder")
+    SELECT c."Id", r.name, r.code, true, r.position
+    FROM "Country" c CROSS JOIN (VALUES
+        (1, 'AP', 'Arica y Parinacota'), (2, 'TA', 'Tarapacá'), (3, 'AN', 'Antofagasta'),
+        (4, 'AT', 'Atacama'), (5, 'CO', 'Coquimbo'), (6, 'VS', 'Valparaíso'),
+        (7, 'RM', 'Metropolitana de Santiago'), (8, 'LI', 'Libertador General Bernardo O''Higgins'),
+        (9, 'ML', 'Maule'), (10, 'NB', 'Ñuble'), (11, 'BI', 'Biobío'), (12, 'AR', 'La Araucanía'),
+        (13, 'LR', 'Los Ríos'), (14, 'LL', 'Los Lagos'), (15, 'AI', 'Aysén del General Carlos Ibáñez del Campo'),
+        (16, 'MA', 'Magallanes y de la Antártica Chilena')) AS r (position, code, name)
+    WHERE c."TwoLetterIsoCode" = 'CL'
+        AND NOT EXISTS (SELECT 1 FROM "StateProvince" s WHERE s."CountryId" = c."Id");
+
+-- Two texts of the admin that nopCommerce 5.00.2 has in no language (it shows
+-- their internal names).
+INSERT INTO "LocaleStringResource" ("LanguageId", "ResourceName", "ResourceValue")
+    SELECT l."Id", t.name, t.text
+    FROM "Language" l CROSS JOIN (VALUES
+        ('admin.catalog.products.fields.pricelists.nopricelist', 'No price lists'),
+        ('admin.configuration.settings.customeruser.blocktitle.privatemessage', 'Private messages')) AS t (name, text)
+    WHERE NOT EXISTS (SELECT 1 FROM "LocaleStringResource" r
+        WHERE r."LanguageId" = l."Id" AND r."ResourceName" = t.name);
+
+-- Texts an upgrade adds only in English: copied to the other languages, which
+-- would show their internal names. Importing a newer language pack in the admin
+-- replaces them.
 INSERT INTO "LocaleStringResource" ("LanguageId", "ResourceName", "ResourceValue")
     SELECT l."Id", r."ResourceName", r."ResourceValue"
     FROM "LocaleStringResource" r CROSS JOIN "Language" l
@@ -215,6 +246,41 @@ UPDATE "MessageTemplate" m
             WHERE l."LanguageCulture" LIKE 'es-%');
 SQL
 fi
+
+# Spanish texts (config/nopcommerce/texts.es.json): "replaces" is the original,
+# a text edited in the admin is different and stays. The language pack's are
+# corrected in every Spanish language; the rest (one text for all the
+# languages) when the store is in Spanish.
+{
+    cat <<SQL
+\\set texts \`cat /usr/local/share/stack/config/nopcommerce/texts.es.json\`
+UPDATE "LocaleStringResource" r
+    SET "ResourceValue" = t.value->>'text'
+    FROM json_each(:'texts'::json->'resources') t
+    WHERE r."ResourceName" = t.key AND r."ResourceValue" = t.value->>'replaces'
+        AND r."LanguageId" IN (SELECT "Id" FROM "Language" WHERE "LanguageCulture" LIKE 'es-%');
+SELECT EXISTS (SELECT 1 FROM "Store" s JOIN "Language" l ON l."Id" = s."DefaultLanguageId"
+    WHERE l."LanguageCulture" LIKE 'es-%') AS spanish \\gset
+\\if :spanish
+UPDATE "Topic" p
+    SET "Title" = CASE WHEN p."Title" = t.value->'title'->>'replaces' THEN t.value->'title'->>'text' ELSE p."Title" END,
+        "Body" = CASE WHEN p."Body" = t.value->'body'->>'replaces' THEN t.value->'body'->>'text' ELSE p."Body" END
+    FROM json_each(:'texts'::json->'topics') t
+    WHERE p."SystemName" = t.key;
+UPDATE "Country" c
+    SET "Name" = t.value->>'text'
+    FROM json_each(:'texts'::json->'countries') t
+    WHERE c."TwoLetterIsoCode" = t.key AND c."Name" = t.value->>'replaces';
+SQL
+    for item in Menu:Name MenuItem:Title DeliveryDate:Name ProductAvailabilityRange:Name ReturnRequestReason:Name \
+        ReturnRequestAction:Name NewsLetterSubscriptionType:Name CustomerRole:Name; do
+        cat <<SQL
+UPDATE "${item%:*}" o SET "${item#*:}" = t.value
+    FROM json_each_text(:'texts'::json->'names'->'${item%:*}') t WHERE o."${item#*:}" = t.key;
+SQL
+    done
+    printf '%s\n' '\endif'
+} >> "${sql}"
 echo "COMMIT;" >> "${sql}"
 
 psql -XAq -v ON_ERROR_STOP=1 -f "${sql}"

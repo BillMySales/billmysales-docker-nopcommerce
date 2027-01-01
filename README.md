@@ -137,7 +137,11 @@ comes from `DB_*` on every start (`scripts/entrypoint.sh`), not from
   - every run: the store URL (`NOP_URL`) and the SMTP account (`SMTP_*`;
     the sender name defaults to `NOP_STORE_NAME`, the address to
     `noreply@example.com`); texts and Spanish email templates that an upgrade
-    adds only in English (see [Upgrades](#upgrades)).
+    adds only in English (see [Upgrades](#upgrades)); the sample slides
+    (phones the store doesn't sell) removed; for Chile, its 16 regions when
+    the country has none (nopCommerce ships no Chilean regions, and an
+    address would only offer "Other"); Spanish texts (see
+    [Spanish texts](#spanish-texts)).
     The app container gets the same variables, so a change recreates it after
     `setup`.
 
@@ -208,6 +212,28 @@ sending the admin email (nopCommerce's web installer always does); use a
 placeholder admin email and change it later if that matters. The call isn't
 blocked on purpose: without that link es-CL gets ~860 text resources instead
 of ~7.9k.
+
+Spanish texts
+-------------
+
+nopCommerce's Spanish language pack has wrong translations ("Close" is
+"Cerca", "Home" is "Casa"), broken links (the customer sees
+`< a href = "/cart" >`) and no texts for the plugins; and the installer
+creates the menus, the pages (About us, Privacy notice...), the country names
+and the return options in English. On every run `setup` writes the texts of
+`config/nopcommerce/texts.es.json`: `resources` in every Spanish language, and
+`topics`, `countries` and `names` (menus, delivery dates, customer roles...)
+when the store's language is Spanish. Each one is only written over the
+original text (`replaces`, or the key in `names`), so what was edited in the
+admin stays. The pages are placeholders, as in English: write yours in the
+admin (Content management > Topics (pages)).
+
+The settings of the integration plugins (PayPal, Zettle, Avalara...) and the
+administration of news, forums and polls are in English: the language pack
+doesn't translate them.
+
+For a new nopCommerce version, compare `replaces` with the texts of a new
+installation: an entry whose original changed does nothing.
 
 Integrations
 ------------
@@ -367,6 +393,12 @@ What was checked for this stack:
   through the admin form; guest one-page checkout (billing, "Despacho",
   "Transferencia bancaria"): 2 × $9.990 = $19.980 with $3.190 IVA
   included, order in CLP.
+- In a browser, on a new store: a guest purchase with its region, the order,
+  its PDF invoice and emails, the admin's dashboard and orders (dates and
+  charts in the store's time zone); about 260 store and admin pages without
+  errors, the store's all in Spanish.
+- Spanish texts on an existing store: a page and a text edited in the admin
+  stay. A store in English (`US-en-US`) keeps its English menus and pages.
 - Emails through SMTP to Mailpit in Spanish (order receipt to the customer,
   new order to the store), with links to `NOP_URL`; scheduled tasks
   running through `NOP_HOST`.

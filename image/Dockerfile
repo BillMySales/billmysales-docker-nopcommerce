@@ -19,9 +19,11 @@ FROM mcr.microsoft.com/dotnet/aspnet:${DOTNET_VERSION}-alpine
 ARG NOP_VERSION
 
 # Globalization (es-CL formats) and the native libraries the official image
-# installs; curl, su-exec and psql for the stack's setup (nopCommerce has no
-# CLI: it's installed through its web installer and configured in the DB).
-RUN apk add --no-cache icu-libs icu-data-full tiff libgdiplus libc-dev tzdata gcompat \
+# installs; krb5-libs, which the PostgreSQL driver looks for (without it, an
+# error in the log on every start); curl, su-exec and psql for the stack's
+# setup (nopCommerce has no CLI: it's installed through its web installer and
+# configured in the DB).
+RUN apk add --no-cache icu-libs icu-data-full tiff libgdiplus libc-dev tzdata gcompat krb5-libs \
         curl su-exec postgresql-client
 ENV DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=false
 
